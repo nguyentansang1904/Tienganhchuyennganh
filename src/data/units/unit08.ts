@@ -1,0 +1,235 @@
+import type { Unit } from '../../types';
+import { mcq, vocab } from '../helpers';
+
+const unit08: Unit = {
+  id: 8,
+  title: 'Global Positioning Systems',
+  titleVi: 'Hệ thống định vị toàn cầu (GNSS)',
+  passages: [
+    {
+      id: 'u08-p1',
+      unitId: 8,
+      title: 'Global Navigation Satellite System (GNSS)',
+      paragraphs: [
+        'The Global Navigation Satellite System is a system that provides global positioning, navigation, and timing information through a network of satellites. This system, which includes constellations like GPS from the United States, GLONASS from Russia, Galileo from the European Union, and BeiDou from China, enables precise navigation across the globe. Each of these constellations, which operates independently but can be used together, contributes to higher accuracy and reliability in positioning.',
+        'GNSS works by using satellites that continuously transmit signals to receivers on Earth. These receivers, which calculate the user’s location by measuring the time delay of these signals, are commonly found in smartphones, cars, and aircraft. Ground control stations, which monitor the status of each satellite, ensure that the data provided by GNSS remains accurate and reliable. This technology, which has become essential for applications in geodesy, navigation, and timing, supports various sectors, including transportation, agriculture, and emergency services.',
+      ],
+      summaryVi:
+        'GNSS cung cấp thông tin định vị, dẫn đường và thời gian toàn cầu qua mạng lưới vệ tinh, gồm các chòm sao GPS (Mỹ), GLONASS (Nga), Galileo (EU), BeiDou (Trung Quốc) – hoạt động độc lập nhưng dùng kết hợp để tăng độ chính xác. Vệ tinh liên tục phát tín hiệu; máy thu tính vị trí bằng cách đo độ trễ thời gian tín hiệu. Trạm điều khiển mặt đất giám sát trạng thái vệ tinh.',
+      vocab: vocab([
+        'Global Navigation Satellite System (GNSS) = Hệ thống vệ tinh dẫn đường toàn cầu',
+        'Positioning = Định vị',
+        'Navigation = Dẫn đường',
+        'Timing = Định thời / Thông tin thời gian',
+        'Constellation = Chòm vệ tinh',
+        'Independently = Một cách độc lập',
+        'Reliability = Độ tin cậy',
+        'Transmit = Truyền / Phát',
+        'Receiver = Máy thu',
+        'Time delay = Độ trễ thời gian',
+        'Ground control station = Trạm điều khiển mặt đất',
+        'Emergency services = Dịch vụ khẩn cấp',
+      ]),
+      questions: [
+        mcq(
+          'u08-p1-q1',
+          'Which constellation of GNSS belongs to the European Union?',
+          ['Galileo', 'GPS', 'GLONASS', 'BeiDou'],
+          '"...GPS from the United States, GLONASS from Russia, Galileo from the European Union, and BeiDou from China."',
+        ),
+        mcq(
+          'u08-p1-q2',
+          'How do GNSS receivers calculate the user’s location?',
+          [
+            'By measuring the time delay of satellite signals',
+            'By measuring the gravity of the Earth',
+            'By reading contour lines',
+            'By taking aerial photographs',
+          ],
+          '"These receivers, which calculate the user’s location by measuring the time delay of these signals..."',
+        ),
+        mcq(
+          'u08-p1-q3',
+          'What is the role of ground control stations?',
+          [
+            'They monitor the status of each satellite',
+            'They launch new satellites',
+            'They calculate the user’s location',
+            'They manufacture receivers',
+          ],
+          '"Ground control stations, which monitor the status of each satellite, ensure that the data provided by GNSS remains accurate and reliable."',
+        ),
+        mcq(
+          'u08-p1-q4',
+          'GNSS provides global positioning, navigation, and __________ information.',
+          ['timing', 'weather', 'population', 'financial'],
+          '"...provides global positioning, navigation, and timing information through a network of satellites."',
+        ),
+        mcq(
+          'u08-p1-q5',
+          'Which statement is true about GNSS constellations?',
+          [
+            'Each operates independently but they can be used together',
+            'They must always be used separately',
+            'Only GPS is accurate',
+            'They are all owned by the United States',
+          ],
+          '"Each of these constellations, which operates independently but can be used together, contributes to higher accuracy and reliability."',
+        ),
+      ],
+    },
+    {
+      id: 'u08-p2',
+      unitId: 8,
+      title: 'GNSS Overview',
+      paragraphs: [
+        'Most of us now know that GNSS “was a good idea all along” and that we are well into Clarke’s third phase. The basic concepts of satellite positioning are very easy to understand. They are so straightforward, in fact, we can provide an illustrative example in class.',
+        'Before the class started, the teacher set up the following demonstration. He tacked cardboard figures of three satellites to the walls and ceiling of the classroom. Each “satellite” had a length of string stapled to it. He marked a location on the floor with a movable dot, then drew the strings down and marked where they all reached the dot. The strings now represented the distances from the dot to the individual satellites. He recorded the location of the dot and removed it from the floor.',
+        'When the students came into the classroom, they used the strings to determine the location. To do this, the students drew the strings down until the ends came together at one point on the floor. They marked this point with a movable dot and compared it with the previously marked position. They were very close. This simple demonstration showed that if you know the location of three satellites and your distance from them, you can determine your position.',
+      ],
+      summaryVi:
+        'Khái niệm định vị vệ tinh rất dễ hiểu. Ví dụ minh hoạ trong lớp: thầy giáo gắn ba hình vệ tinh bằng bìa lên tường, trần; mỗi "vệ tinh" có một sợi dây. Thầy đánh dấu một điểm trên sàn, kéo dây tới điểm đó – độ dài dây biểu thị khoảng cách tới từng vệ tinh. Học sinh kéo các sợi dây cho đến khi gặp nhau tại một điểm và tìm lại được vị trí rất gần. Kết luận: biết vị trí của ba vệ tinh và khoảng cách tới chúng thì xác định được vị trí của mình.',
+      vocab: vocab([
+        'Satellite positioning = Định vị vệ tinh',
+        'Straightforward = Đơn giản / Dễ hiểu',
+        'Illustrative example = Ví dụ minh hoạ',
+        'Demonstration = Sự trình diễn / Minh hoạ',
+        'Tack = Ghim / Đính',
+        'Cardboard = Bìa cứng',
+        'Ceiling = Trần nhà',
+        'String = Sợi dây',
+        'Staple = Dập ghim',
+        'Movable dot = Chấm có thể di chuyển',
+        'Determine position = Xác định vị trí',
+      ]),
+      questions: [
+        mcq(
+          'u08-p2-q1',
+          'In the classroom demonstration, what did the strings represent?',
+          [
+            'The distances from the dot to the individual satellites',
+            'The orbits of the satellites',
+            'The radio signals of the satellites',
+            'The time delay of the signals',
+          ],
+          '"The strings now represented the distances from the dot to the individual satellites."',
+        ),
+        mcq(
+          'u08-p2-q2',
+          'How many cardboard satellites did the teacher use?',
+          ['Three', 'Two', 'Four', 'Twenty-four'],
+          '"He tacked cardboard figures of three satellites to the walls and ceiling of the classroom."',
+        ),
+        mcq(
+          'u08-p2-q3',
+          'How did the students determine the location?',
+          [
+            'They drew the strings down until the ends came together at one point',
+            'They used a GPS receiver',
+            'They measured the angle to each satellite',
+            'They asked the teacher',
+          ],
+          '"...the students drew the strings down until the ends came together at one point on the floor."',
+        ),
+        mcq(
+          'u08-p2-q4',
+          'What did the simple demonstration show?',
+          [
+            'If you know the location of three satellites and your distance from them, you can determine your position',
+            'Satellites move very fast around the Earth',
+            'GNSS is too complicated for students',
+            'One satellite is enough to determine your position',
+          ],
+          'Câu kết của bài.',
+        ),
+        mcq(
+          'u08-p2-q5',
+          'According to the passage, the basic concepts of satellite positioning are very __________ to understand.',
+          ['easy', 'difficult', 'expensive', 'dangerous'],
+          '"The basic concepts of satellite positioning are very easy to understand."',
+        ),
+      ],
+    },
+    {
+      id: 'u08-p3',
+      unitId: 8,
+      title: 'GNSS Systems',
+      paragraphs: [
+        'Although you may already be familiar with the term “GPS” (Global Positioning System), you may not have heard the term “GNSS” (Global Navigation Satellite System), which is used to describe the collection of satellite positioning systems that are now operating or planned.',
+        'GPS (United States): GPS was the first GNSS system. GPS (or NAVSTAR, as it is officially called) satellites were first launched in the late 1970s and early 1980s for the U.S. Department of Defense. Since that time, several generations (referred to as “Blocks”) of GPS satellites have been launched. Initially, GPS was available only for military use but in 1983, a decision was made to extend GPS to civilian use.',
+        'GLONASS (Russia): GLONASS was developed by the Soviet Union as an experimental military communications system during the 1970s. When the Cold War ended, the Soviet Union recognised that GLONASS had commercial applications through the system’s ability to transmit weather broadcasts, communications, navigation and reconnaissance data. The first GLONASS satellite was launched in 1982, and the system was declared fully operational in 1993. After a period where GLONASS performance declined, Russia committed to bringing the system up to the required minimum of 18 active satellites. Since 2011, GLONASS has a full deployment of 24 satellites in the constellation.',
+        'Galileo (European Union): Galileo, Europe’s Global Navigation Satellite System, provides a highly accurate and guaranteed global positioning service under civilian control. The U.S. and European Union have been cooperating since 2004 to ensure that GPS and Galileo are compatible and interoperable at the user level. Galileo guarantees availability of service under all but the most extreme circumstances, and it will inform users, within seconds, of a failure of any satellite. This makes it suitable for applications where safety is crucial, such as in air and ground transportation. The first experimental Galileo satellite, part of the Galileo System Test Bed (GSTB) was launched in December 2005, and a second in April 2008. Four in-orbit validation satellites were launched in 2011 and 2012 to validate the basic Galileo space and ground segment.',
+        'BeiDou (China): The Chinese GNSS is known as the BeiDou Navigation Satellite System (BDS). Phase 2 of the BeiDou system (BDS-2) officially became operational in December 2012, providing coverage for the Asia Pacific region. Initially, the regional BeiDou space segment had five Geostationary Earth Orbit (GEO) satellites, five Inclined Geosynchronous Orbit (IGSO) satellites and four Medium Earth Orbit (MEO) satellites. Phase 3 of the BeiDou system (BDS-3) became fully operational in 2020, and BeiDou now provides global coverage with enhanced regional coverage. As of 2021, the space segment consists of a constellation of 45 satellites.',
+        'NavIC (India): The Navigation with Indian Constellation (NavIC) provides service to India and the surrounding area. The full constellation of seven satellites is planned to be deployed by 2015. QZSS (Japan): QZSS is a regional navigation satellite system that provides service to Japan and the Asia-Oceania region. The QZSS system is planned to be deployed by 2018.',
+      ],
+      summaryVi:
+        'GNSS là tập hợp các hệ thống định vị vệ tinh. GPS (Mỹ, tên chính thức NAVSTAR) là hệ đầu tiên, phóng cuối 1970s–đầu 1980s cho Bộ Quốc phòng Mỹ, mở cho dân sự năm 1983. GLONASS (Nga) do Liên Xô phát triển, vệ tinh đầu tiên 1982, hoạt động đầy đủ 1993, từ 2011 có đủ 24 vệ tinh. Galileo (EU) do dân sự kiểm soát, độ chính xác cao, báo lỗi vệ tinh trong vài giây. BeiDou (Trung Quốc): BDS-2 hoạt động 12/2012 (châu Á – Thái Bình Dương), BDS-3 toàn cầu năm 2020, 45 vệ tinh (2021). Hệ khu vực: NavIC (Ấn Độ, 7 vệ tinh), QZSS (Nhật Bản).',
+      vocab: vocab([
+        'Be familiar with = Quen thuộc với',
+        'Launch = Phóng (vệ tinh)',
+        'Department of Defense = Bộ Quốc phòng',
+        'Generation = Thế hệ',
+        'Military use = Mục đích quân sự',
+        'Civilian use = Mục đích dân sự',
+        'Experimental = Thử nghiệm',
+        'Commercial application = Ứng dụng thương mại',
+        'Reconnaissance data = Dữ liệu trinh sát',
+        'Fully operational = Hoạt động đầy đủ',
+        'Deployment = Sự triển khai',
+        'Compatible = Tương thích',
+        'Interoperable = Có khả năng tương tác / dùng chung',
+        'Extreme circumstances = Hoàn cảnh khắc nghiệt',
+        'In-orbit validation = Kiểm định trên quỹ đạo',
+        'Space segment = Phân đoạn không gian',
+        'Ground segment = Phân đoạn mặt đất',
+        'Geostationary Earth Orbit (GEO) = Quỹ đạo địa tĩnh',
+        'Medium Earth Orbit (MEO) = Quỹ đạo trung bình',
+        'Coverage = Vùng phủ sóng',
+      ]),
+      questions: [
+        mcq(
+          'u08-p3-q1',
+          'Which was the first GNSS system?',
+          ['GPS', 'GLONASS', 'Galileo', 'BeiDou'],
+          '"GPS was the first GNSS system."',
+        ),
+        mcq(
+          'u08-p3-q2',
+          'In which year was the decision made to extend GPS to civilian use?',
+          ['1983', '1993', '1978', '2004'],
+          '"...in 1983, a decision was made to extend GPS to civilian use."',
+        ),
+        mcq(
+          'u08-p3-q3',
+          'Since 2011, how many satellites has GLONASS had in its constellation?',
+          ['24', '18', '45', '7'],
+          '"Since 2011, GLONASS has a full deployment of 24 satellites in the constellation."',
+        ),
+        mcq(
+          'u08-p3-q4',
+          'Why is Galileo suitable for applications where safety is crucial?',
+          [
+            'It informs users within seconds of a failure of any satellite',
+            'It is controlled by the military',
+            'It only works in Europe',
+            'It has the largest number of satellites',
+          ],
+          '"...it will inform users, within seconds, of a failure of any satellite. This makes it suitable for applications where safety is crucial."',
+        ),
+        mcq(
+          'u08-p3-q5',
+          'Which statement about BeiDou is true?',
+          [
+            'BDS-3 became fully operational in 2020 and provides global coverage',
+            'BeiDou is a Russian system',
+            'BeiDou only covers India',
+            'BeiDou was the first GNSS system',
+          ],
+          '"Phase 3 of the BeiDou system (BDS-3) became fully operational in 2020, and BeiDou now provides global coverage."',
+        ),
+      ],
+    },
+  ],
+};
+
+export default unit08;

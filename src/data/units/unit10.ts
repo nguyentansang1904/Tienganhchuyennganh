@@ -1,0 +1,228 @@
+import type { Unit } from '../../types';
+import { mcq, vocab } from '../helpers';
+
+const unit10: Unit = {
+  id: 10,
+  title: 'Terrain Mapping and Analysis',
+  titleVi: 'Thành lập bản đồ và phân tích địa hình',
+  passages: [
+    {
+      id: 'u10-p1',
+      unitId: 10,
+      title: 'Terrain Mapping and Analysis',
+      paragraphs: [
+        'Terrain mapping and analysis have evolved significantly over the years. Modern techniques for terrain mapping, such as using satellite imagery and LiDAR, are far more accurate than older methods like ground surveys. For instance, satellite imagery provides a more comprehensive view of the terrain compared to traditional aerial photographs. When comparing digital elevation models (DEMs) with simple contour maps, DEMs offer a more detailed representation of the landscape. The resolution of DEMs is often finer than that of contour maps, allowing for better analysis of terrain features.',
+        'In terms of efficiency, GIS-based terrain analysis is much more efficient than manual analysis. GIS tools can process vast amounts of data quickly, whereas manual methods are labor-intensive and time-consuming. Additionally, terrain maps created with modern technology are clearer and easier to interpret than those made with older techniques. If advanced terrain mapping technologies are used, the results are likely to be more accurate and reliable. Overall, the advancements in terrain mapping and analysis have made it possible to achieve more precise and insightful results than ever before.',
+      ],
+      summaryVi:
+        'Kỹ thuật thành lập bản đồ địa hình hiện đại (ảnh vệ tinh, LiDAR) chính xác hơn nhiều so với đo đạc mặt đất truyền thống. Ảnh vệ tinh cho cái nhìn tổng quát hơn ảnh hàng không; DEM thể hiện chi tiết hơn bản đồ đường đồng mức, độ phân giải mịn hơn. Phân tích địa hình bằng GIS hiệu quả hơn phân tích thủ công (vốn tốn công sức, thời gian). Bản đồ hiện đại rõ ràng, dễ giải đoán, kết quả chính xác và tin cậy hơn.',
+      vocab: vocab([
+        'Terrain mapping = Thành lập bản đồ địa hình',
+        'Evolve = Phát triển / Tiến hoá',
+        'Ground survey = Đo đạc mặt đất',
+        'Comprehensive view = Cái nhìn toàn diện',
+        'Landscape = Cảnh quan',
+        'Resolution = Độ phân giải',
+        'Finer = Mịn hơn / Chi tiết hơn',
+        'Efficiency = Hiệu quả',
+        'Manual analysis = Phân tích thủ công',
+        'Labor-intensive = Tốn nhiều công sức',
+        'Time-consuming = Tốn thời gian',
+        'Interpret = Giải đoán / Diễn giải',
+        'Insightful = Sâu sắc',
+      ]),
+      questions: [
+        mcq(
+          'u10-p1-q1',
+          'Which modern techniques for terrain mapping are mentioned in the passage?',
+          ['Satellite imagery and LiDAR', 'Compasses and sextants', 'Ground surveys only', 'Hand-drawn sketches'],
+          '"Modern techniques for terrain mapping, such as using satellite imagery and LiDAR, are far more accurate than older methods like ground surveys."',
+        ),
+        mcq(
+          'u10-p1-q2',
+          'Compared with simple contour maps, DEMs offer __________.',
+          ['a more detailed representation of the landscape', 'a less accurate picture', 'only colorful images', 'no elevation information'],
+          '"When comparing DEMs with simple contour maps, DEMs offer a more detailed representation of the landscape."',
+        ),
+        mcq(
+          'u10-p1-q3',
+          'Why is GIS-based terrain analysis more efficient than manual analysis?',
+          [
+            'GIS tools can process vast amounts of data quickly',
+            'GIS does not need any data',
+            'Manual analysis is always more accurate',
+            'GIS is free for everyone',
+          ],
+          '"GIS tools can process vast amounts of data quickly, whereas manual methods are labor-intensive and time-consuming."',
+        ),
+        mcq(
+          'u10-p1-q4',
+          'Manual methods of terrain analysis are described as __________.',
+          ['labor-intensive and time-consuming', 'quick and cheap', 'clear and easy', 'automatic'],
+          '"...manual methods are labor-intensive and time-consuming."',
+        ),
+        mcq(
+          'u10-p1-q5',
+          'Which statement is true according to the passage?',
+          [
+            'Satellite imagery provides a more comprehensive view than traditional aerial photographs.',
+            'Ground surveys are more accurate than LiDAR.',
+            'Contour maps have finer resolution than DEMs.',
+            'Modern terrain maps are harder to interpret.',
+          ],
+          '"...satellite imagery provides a more comprehensive view of the terrain compared to traditional aerial photographs."',
+        ),
+      ],
+    },
+    {
+      id: 'u10-p2',
+      unitId: 10,
+      title: 'Contouring',
+      paragraphs: [
+        'Contouring is a common method for terrain mapping. Contour lines connect points of equal elevation, the contour interval represents the vertical distance between contour lines, and the base contour is the contour from which contouring starts. Suppose a DEM has elevation readings ranging from 743 to 1986 meters. If the base contour were set at 800 and the contour interval at 100, then contouring would create the contour lines of 800, 900, 1000, and so on.',
+        'The arrangement and pattern of contour lines reflect the topography. For example, contour lines are closely spaced in steep terrain and are curved in the upstream direction along a stream. With some training and experience in reading contour lines, we can visualize, and even judge the accuracy of, the terrain as simulated by digital data.',
+        'Automated contouring follows two basic steps: (1) detecting a contour line that intersects a raster cell or a triangle, and (2) drawing the contour line through the raster cell or triangle. A TIN is a good example for illustrating automated contouring because it has elevation readings for all nodes from triangulation. Given a contour line, every triangle edge is examined to determine if the line should pass through the edge. If it does, linear interpolation, which assumes a constant gradient between the end nodes of the edge, can determine the contour line’s position along the edge. After all the positions are calculated, they are connected to form the contour line. The initial contour line consists of straight-line segments, which can be smoothed by fitting a mathematical function such as splines to points that make up the line.',
+      ],
+      summaryVi:
+        'Vẽ đường đồng mức là phương pháp phổ biến để lập bản đồ địa hình. Đường đồng mức nối các điểm có cùng độ cao; khoảng cao đều là khoảng cách đứng giữa các đường; đường đồng mức cơ sở là đường bắt đầu. Đường đồng mức dày ở địa hình dốc và cong về phía thượng nguồn dọc theo suối. Vẽ tự động gồm 2 bước: (1) phát hiện đường đồng mức cắt ô raster/tam giác, (2) vẽ đường qua ô/tam giác đó. Với TIN, dùng nội suy tuyến tính trên các cạnh tam giác, sau đó làm trơn bằng hàm spline.',
+      vocab: vocab([
+        'Contouring = Vẽ đường đồng mức',
+        'Equal elevation = Cùng độ cao',
+        'Contour interval = Khoảng cao đều',
+        'Base contour = Đường đồng mức cơ sở',
+        'Elevation reading = Giá trị độ cao đọc được',
+        'Closely spaced = Sát nhau / Dày',
+        'Steep terrain = Địa hình dốc',
+        'Upstream = Thượng nguồn / Ngược dòng',
+        'Stream = Suối / Dòng chảy',
+        'Automated contouring = Vẽ đường đồng mức tự động',
+        'Raster cell = Ô raster',
+        'Triangulation = Phép tam giác hoá',
+        'Node = Nút / Đỉnh',
+        'Edge = Cạnh',
+        'Linear interpolation = Nội suy tuyến tính',
+        'Constant gradient = Độ dốc không đổi',
+        'Straight-line segment = Đoạn thẳng',
+        'Spline = Hàm spline (đường cong trơn)',
+      ]),
+      questions: [
+        mcq(
+          'u10-p2-q1',
+          'What do contour lines connect?',
+          ['Points of equal elevation', 'Points of equal temperature', 'Cities of equal population', 'Roads of equal length'],
+          '"Contour lines connect points of equal elevation."',
+        ),
+        mcq(
+          'u10-p2-q2',
+          'What does the contour interval represent?',
+          [
+            'The vertical distance between contour lines',
+            'The horizontal distance between two cities',
+            'The first contour line',
+            'The highest elevation on the map',
+          ],
+          '"...the contour interval represents the vertical distance between contour lines."',
+        ),
+        mcq(
+          'u10-p2-q3',
+          'If a DEM has elevation readings from 743 to 1986 meters, the base contour is 800 and the interval is 100, which contour lines will be created?',
+          ['800, 900, 1000, and so on', '743, 843, 943, and so on', '700, 800, 900, and so on', '100, 200, 300, and so on'],
+          '"...then contouring would create the contour lines of 800, 900, 1000, and so on."',
+        ),
+        mcq(
+          'u10-p2-q4',
+          'In steep terrain, contour lines are __________.',
+          ['closely spaced', 'widely spaced', 'always straight', 'absent'],
+          '"...contour lines are closely spaced in steep terrain."',
+        ),
+        mcq(
+          'u10-p2-q5',
+          'How can the initial contour line made of straight-line segments be smoothed?',
+          [
+            'By fitting a mathematical function such as splines',
+            'By increasing the contour interval',
+            'By deleting the triangles',
+            'By using aerial photographs',
+          ],
+          '"...which can be smoothed by fitting a mathematical function such as splines to points that make up the line."',
+        ),
+      ],
+    },
+    {
+      id: 'u10-p3',
+      unitId: 10,
+      title: 'Raster versus TIN',
+      paragraphs: [
+        'We can often choose either elevation rasters or TINs for terrain mapping and analysis. A GIS can also convert a raster to a TIN or a TIN to a raster. Given these options, we might ask which data model to use. There is no easy answer to the question. Essentially, rasters and TINs differ in data flexibility and computational efficiency.',
+        'One of the main advantages of using a Triangulated Irregular Network (TIN) is its flexibility regarding input data sources. We can construct a TIN from a variety of inputs, including Digital Elevation Models (DEMs), contour lines, GPS data, LiDAR data, and survey data. This flexibility allows us to add elevation points to a TIN precisely at their locations and to include breaklines – such as streams, roads, ridgelines, and shorelines – to define surface discontinuities.',
+        'In contrast, a DEM or an elevation raster struggles to accurately represent a stream in hilly terrain and its associated topographic features if the stream width is narrower than the raster resolution. Moreover, an elevation raster has a fixed cell size, which limits its adaptability. Unlike a TIN, we cannot add new sample points to an elevation raster to enhance its surface accuracy. Assuming the production methods are equivalent, the only way to improve a raster’s accuracy is by increasing its resolution – such as enhancing it from 30 meters to 10 meters. Researchers, particularly those focused on small watersheds, have advocated for the use of DEMs with a 10-meter resolution and even finer resolutions. However, this increase in DEM resolution is costly, as it necessitates the recompilation of elevation data.',
+      ],
+      summaryVi:
+        'Có thể chọn raster độ cao hoặc TIN để lập bản đồ và phân tích địa hình; GIS có thể chuyển đổi qua lại. Hai mô hình khác nhau về tính linh hoạt dữ liệu và hiệu quả tính toán. Ưu điểm của TIN: linh hoạt nguồn dữ liệu đầu vào (DEM, đường đồng mức, GPS, LiDAR, số liệu đo), thêm được điểm độ cao chính xác và các đường đứt gãy (suối, đường, sống núi, bờ biển). Raster có kích thước ô cố định, khó thể hiện suối hẹp hơn độ phân giải; chỉ có thể tăng độ chính xác bằng cách tăng độ phân giải (30 m → 10 m) – tốn kém.',
+      vocab: vocab([
+        'Elevation raster = Raster độ cao',
+        'Triangulated Irregular Network (TIN) = Mạng tam giác không đều',
+        'Convert = Chuyển đổi',
+        'Data model = Mô hình dữ liệu',
+        'Data flexibility = Tính linh hoạt của dữ liệu',
+        'Computational efficiency = Hiệu quả tính toán',
+        'Input data source = Nguồn dữ liệu đầu vào',
+        'Survey data = Dữ liệu đo đạc',
+        'Breakline = Đường đứt gãy (đường đặc trưng địa hình)',
+        'Ridgeline = Đường sống núi',
+        'Shoreline = Đường bờ biển',
+        'Surface discontinuity = Sự gián đoạn bề mặt',
+        'Hilly terrain = Địa hình đồi núi',
+        'Fixed cell size = Kích thước ô cố định',
+        'Sample point = Điểm mẫu',
+        'Watershed = Lưu vực',
+        'Advocate = Ủng hộ / Chủ trương',
+        'Recompilation = Sự biên tập / tổng hợp lại',
+      ]),
+      questions: [
+        mcq(
+          'u10-p3-q1',
+          'In what ways do rasters and TINs essentially differ?',
+          ['In data flexibility and computational efficiency', 'In color and size', 'In price and popularity', 'In language and format'],
+          '"Essentially, rasters and TINs differ in data flexibility and computational efficiency."',
+        ),
+        mcq(
+          'u10-p3-q2',
+          'What is one of the main advantages of a TIN?',
+          [
+            'Its flexibility regarding input data sources',
+            'Its fixed cell size',
+            'Its inability to include breaklines',
+            'Its very low accuracy',
+          ],
+          '"One of the main advantages of using a TIN is its flexibility regarding input data sources."',
+        ),
+        mcq(
+          'u10-p3-q3',
+          'Which of the following is NOT listed as a breakline?',
+          ['Buildings', 'Streams', 'Roads', 'Shorelines'],
+          'Breaklines: streams, roads, ridgelines, shorelines – không có buildings.',
+        ),
+        mcq(
+          'u10-p3-q4',
+          'Assuming equivalent production methods, the only way to improve a raster’s accuracy is by __________.',
+          ['increasing its resolution', 'adding new sample points', 'adding breaklines', 'changing its color'],
+          '"...the only way to improve a raster’s accuracy is by increasing its resolution – such as enhancing it from 30 meters to 10 meters."',
+        ),
+        mcq(
+          'u10-p3-q5',
+          'Why is increasing DEM resolution costly?',
+          [
+            'It necessitates the recompilation of elevation data',
+            'It requires launching new satellites',
+            'It needs more contour lines to be printed',
+            'It makes the files smaller',
+          ],
+          '"...this increase in DEM resolution is costly, as it necessitates the recompilation of elevation data."',
+        ),
+      ],
+    },
+  ],
+};
+
+export default unit10;

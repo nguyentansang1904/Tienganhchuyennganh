@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ============================================================
+   DESIGN TOKENS – chỉ giao diện sáng.
+   Nền trắng, chữ đen, một màu nhấn (xanh bản đồ).
+   Xanh lá / đỏ CHỈ dùng cho đúng / sai. Nâu đường đồng mức cho gợi ý.
+   ============================================================ */
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #15181c;
+  --card: #ffffff;
+  --card-foreground: var(--foreground);
+  --popover: #ffffff;
+  --popover-foreground: var(--foreground);
+  --muted: #f4f5f3;
+  --muted-foreground: #565c64;
+  --border: #e1e3df;
+  --input: #c6c9c3;
+
+  --primary: #1d4f91;
+  --primary-foreground: #ffffff;
+  --primary-soft: #edf3fa;
+  --primary-strong: #153c70;
+
+  --accent: #8a5a2b;
+  --accent-soft: #f7f1ea;
+  --accent-foreground: #6d4520;
+
+  --success: #1d7348;
+  --success-soft: #edf6f0;
+  --danger: #b42318;
+  --danger-soft: #fcefed;
+  --warning: #8f5b00;
+  --warning-soft: #fcf5e3;
+
+  --ring: #1d4f91;
+}
+
+@theme inline {
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Literata', Georgia, 'Times New Roman', serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-strong: var(--primary-strong);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-destructive: var(--danger);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-2xl: 8px;
+
+  /* Phẳng: không đổ bóng, trừ lớp nổi (popover, bảng trượt) */
+  --shadow-card: 0 0 #0000;
+  --shadow-sm: 0 0 #0000;
+  --shadow-md: 0 0 #0000;
+  --shadow-lg: 0 0 #0000;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2;
+  }
+}
+
+@layer components {
+  .reading {
+    @apply font-serif text-[1.06rem] leading-[1.85] text-foreground/90;
+  }
+  .reading p + p {
+    @apply mt-4;
+  }
+  .reading .reading-block + .reading-block {
+    @apply mt-4;
+  }
+  .reading p + p.reading-vi {
+    @apply mt-2;
+  }
+  .reading .reading-vi {
+    @apply border-l-[3px] border-primary/35 pl-3 font-sans text-[0.97rem] leading-[1.75] text-foreground/75;
+  }
+  .reading .reading-vi-solo {
+    @apply border-l-0 pl-0 font-serif text-[1.06rem] leading-[1.85] text-foreground/90;
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  .flip-card {
+    perspective: 1200px;
+  }
+  .flip-inner {
+    transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.3, 1);
+    transform-style: preserve-3d;
+  }
+  .flip-inner.flipped {
+    transform: rotateY(180deg);
+  }
+  .flip-face {
+    backface-visibility: hidden;
+  }
+  .flip-back {
+    transform: rotateY(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
