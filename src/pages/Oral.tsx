@@ -212,7 +212,7 @@ export function OralPractice({ id }: { id: string }) {
         </div>
       </Card>
 
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
         {/* Luyện trả lời */}
         <Card className="p-5">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
