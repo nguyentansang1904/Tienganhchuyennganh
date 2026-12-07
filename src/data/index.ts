@@ -35,7 +35,7 @@ export const PASSAGES: StudyPassage[] = UNITS.flatMap((u) => u.passages);
 const lectureSets: QuestionSet[] = PASSAGES.map((p) => ({
   id: `lecture-${p.id}`,
   source: 'lecture',
-  label: `Unit ${p.unitId}`,
+  label: `Chủ đề ${p.unitId}`,
   title: p.title,
   unitId: p.unitId,
   passage: p.paragraphs,
@@ -59,12 +59,20 @@ function withAid(set: QuestionSet): QuestionSet {
 export const ALL_SETS: QuestionSet[] = [...sampleExam, ...lectureSets, ...longReading, ...shortReading, ...translation].map(withAid);
 
 export const SOURCE_INFO: Record<SetSource, { name: string; short: string; desc: string }> = {
-  sample: { name: 'Đề mẫu (detienganh)', short: 'Đề mẫu', desc: 'Bài đọc + 5 câu trắc nghiệm, đúng cấu trúc đề thi' },
-  lecture: { name: 'Bài giảng (Tổng hợp)', short: 'Bài giảng', desc: 'Câu hỏi trắc nghiệm soạn từ 10 Unit bài giảng' },
-  long: { name: 'Bài đọc dài (V2)', short: 'Đọc dài', desc: 'Ngân hàng đề V2 – bài đọc dài' },
-  short: { name: 'Bài đọc ngắn (V2)', short: 'Đọc ngắn', desc: 'Ngân hàng đề V2 – trả lời câu hỏi ngắn' },
-  translate: { name: 'Dịch Anh → Việt (V2)', short: 'Dịch', desc: 'Ngân hàng đề V2 – dịch câu sang tiếng Việt' },
+  sample: { name: 'Đề mẫu', short: 'Đề mẫu', desc: 'Đề thi mẫu: mỗi bài đọc kèm 5 câu trắc nghiệm.' },
+  lecture: { name: 'Bài giảng', short: 'Bài giảng', desc: 'Trắc nghiệm soạn từ bài đọc của 10 chủ đề.' },
+  long: { name: 'Bài đọc dài', short: 'Đọc dài', desc: 'Bài đọc dài, trả lời câu hỏi hoặc chọn đáp án.' },
+  short: { name: 'Bài đọc ngắn', short: 'Đọc ngắn', desc: 'Bài đọc ngắn, trả lời câu hỏi bằng tiếng Anh.' },
+  translate: { name: 'Dịch sang tiếng Việt', short: 'Dịch', desc: 'Dịch từng câu tiếng Anh sang tiếng Việt.' },
 };
+
+/** Dòng mô tả ngắn cho một bộ đề, ví dụ "Đọc dài · Đề 01 · Chủ đề 8" (không lặp chữ). */
+export function setMeta(s: QuestionSet) {
+  const short = SOURCE_INFO[s.source].short;
+  const parts = [s.label.startsWith(short) ? s.label : `${short} · ${s.label}`];
+  if (s.unitId && !s.label.startsWith('Chủ đề')) parts.push(`Chủ đề ${s.unitId}`);
+  return parts.join(' · ');
+}
 
 export const setsBySource = (source: SetSource) => ALL_SETS.filter((s) => s.source === source);
 

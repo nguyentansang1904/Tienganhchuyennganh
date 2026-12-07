@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Eye, Printer } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { findUnit, SOURCE_INFO, UNITS } from '../data';
+import { findUnit, setMeta, UNITS } from '../data';
 import { href } from '../lib/router';
 import { topicSets } from '../lib/topics';
 import type { Question } from '../types';
@@ -103,7 +103,7 @@ export default function Review({ unitId }: { unitId: number }) {
             <div className="border-b-2 border-foreground/80 pb-2">
               <h2 className="text-lg font-bold">{s.title}</h2>
               <div className="text-[13px] text-muted-foreground">
-                {SOURCE_INFO[s.source].short}{s.source !== 'lecture' && ` · ${s.label}`}
+                {setMeta(s)}
               </div>
               {s.passage && (
                 <details className="mt-2 print:hidden">

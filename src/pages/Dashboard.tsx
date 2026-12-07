@@ -77,7 +77,7 @@ export default function Dashboard() {
         {/* Unit progress */}
         <Card className="p-5">
           <SectionTitle action={<a href={href('/lessons')} className="text-xs font-semibold text-primary hover:underline">Xem bài học</a>}>
-            Tiến độ theo Unit
+            Tiến độ theo chủ đề
           </SectionTitle>
           <div className="divide-y">
             {data.units.map(({ unit, ratio, ok, total, read }) => (
@@ -116,7 +116,7 @@ export default function Dashboard() {
                 to={`/read/${data.nextPassage.id}`}
                 tone="bg-primary-soft text-primary"
                 title={`Đọc: ${data.nextPassage.title}`}
-                desc={`Unit ${data.nextPassage.unitId} – kèm tóm tắt & từ vựng`}
+                desc={`Chủ đề ${data.nextPassage.unitId} – kèm tóm tắt và từ vựng`}
               />
             )}
             {data.nextOral && (

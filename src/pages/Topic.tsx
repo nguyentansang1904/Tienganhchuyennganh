@@ -13,11 +13,16 @@ import SetRunner from '../components/SetRunner';
 function Step({ n, title, desc, progress, done, children }: { n: number; title: string; desc: string; progress?: Ratio; done?: boolean; children: ReactNode }) {
   const complete = done ?? (progress ? progress.ratio >= STEP_DONE : false);
   return (
-    <li className="flex gap-2 border-b py-6">
-      <span className={`w-7 shrink-0 text-[15px] font-bold tabular-nums ${complete ? 'text-success' : 'text-muted-foreground'}`}>
-        {complete ? <Check className="size-5" aria-label="Đã xong" /> : n}
+    <li className="relative flex gap-4 pb-9 [&:last-child>.line]:hidden">
+      <span aria-hidden className="line absolute top-8 bottom-1 left-[13.5px] w-px bg-foreground/20" />
+      <span
+        className={`relative grid size-7 shrink-0 place-items-center rounded-full border-2 text-[13px] font-bold tabular-nums ${
+          complete ? 'border-success bg-success text-white' : 'border-foreground/25 bg-background text-muted-foreground'
+        }`}
+      >
+        {complete ? <Check className="size-4" aria-label="Đã xong" /> : n}
       </span>
-      <div className="min-w-0 flex-1">
+      <div className="min-w-0 flex-1 pt-0.5">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3">
           <h2 className="font-bold">{title}</h2>
           {progress && (
@@ -96,7 +101,7 @@ export default function Topic({ unitId }: { unitId: number }) {
       </a>
       <PageHeader eyebrow={`Chủ đề ${unit.id} · hoàn thành ${t.percent}%`} title={unit.title} desc={unit.titleVi} />
 
-      <ol className="border-t">
+      <ol className="border-t pt-7">
         <Step n={1} title="Học từ vựng" desc="Thuộc thuật ngữ trước thì đọc bài sẽ dễ hơn rất nhiều." progress={t.vocab}>
           <LinkButton size="sm" href={href(`/vocab/unit/${unitId}`)}>
             <Layers /> Học thẻ từ vựng
@@ -134,7 +139,7 @@ export default function Topic({ unitId }: { unitId: number }) {
       </ol>
 
       {oral.length > 0 && (
-        <details className="mt-6 border-b">
+        <details className="border-y">
           <summary className="cursor-pointer py-3 text-sm font-bold">Luyện thêm: {oral.length} câu vấn đáp của chủ đề</summary>
           <div className="divide-y border-t">
             {oral.map((o) => (

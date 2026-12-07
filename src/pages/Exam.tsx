@@ -5,7 +5,6 @@ import {
   CheckCircle2,
   ChevronDown,
   Clock,
-  Dices,
   Flag,
   LogOut,
   Minus,
@@ -86,7 +85,7 @@ function Setup({
     if (templateId !== 'custom') return TEMPLATES.find((t) => t.id === templateId)!;
     return {
       id: 'custom',
-      name: 'Đề tuỳ chỉnh',
+      name: 'Tự chọn',
       desc: '',
       minutes,
       sections: KIND_ORDER.filter((k) => custom[k] > 0).map((k) => ({ kind: k, count: custom[k] })),
@@ -105,9 +104,8 @@ function Setup({
   return (
     <div>
       <PageHeader
-        eyebrow="Thi thử"
-        title="Bốc đề ngẫu nhiên"
-        desc="Hệ thống bốc ngẫu nhiên bài đọc từ ngân hàng đề (ưu tiên bài bạn chưa gặp gần đây), có đồng hồ đếm ngược và chấm điểm ngay khi nộp bài."
+                title="Thi thử"
+        desc="Chọn dạng đề rồi bấm Bốc đề. Đề được chọn ngẫu nhiên, tính giờ như thi thật và có điểm ngay khi nộp."
       />
 
       {resume && (
@@ -131,7 +129,7 @@ function Setup({
       )}
 
       <div className="grid gap-3 md:grid-cols-2">
-        {[...TEMPLATES, { id: 'custom', name: 'Đề tuỳ chỉnh', desc: 'Tự chọn số lượng từng dạng bài và thời gian làm bài.', minutes, sections: [] } as ExamTemplate].map((t) => {
+        {[...TEMPLATES, { id: 'custom', name: 'Tự chọn', desc: 'Tự chọn số phần của từng dạng bài và thời gian làm bài.', minutes, sections: [] } as ExamTemplate].map((t) => {
           const active = templateId === t.id;
           return (
             <button
@@ -139,7 +137,7 @@ function Setup({
               type="button"
               onClick={() => setTemplateId(t.id)}
               className={cn(
-                'relative rounded-lg border bg-card p-5 text-left transition-colors',
+                'relative rounded-lg border bg-card p-4 text-left transition-colors',
                 active ? 'border-primary ring-1 ring-primary' : 'hover:border-primary/40',
               )}
             >
@@ -148,24 +146,12 @@ function Setup({
                   {active && <span className="size-2.5 rounded-full bg-primary" />}
                 </span>
                 <span className="font-bold">{t.name}</span>
-                {t.recommended && (
-                  <Badge tone="accent" className="ml-auto">
-                    <Sparkles /> Khuyên dùng
-                  </Badge>
-                )}
               </div>
               <p className="pl-7 text-sm text-muted-foreground">{t.desc}</p>
               {t.id !== 'custom' && (
-                <div className="mt-3 flex flex-wrap gap-1.5 pl-7">
-                  {t.sections.map((s, i) => (
-                    <Badge key={i}>
-                      {s.count} × {SECTION_INFO[s.kind].name}
-                    </Badge>
-                  ))}
-                  <Badge tone="primary">
-                    <Clock /> {t.minutes} phút
-                  </Badge>
-                </div>
+                <p className="mt-1.5 pl-7 text-[13px] font-semibold tabular-nums">
+                  {t.sections.reduce((n, s) => n + s.count * 5, 0)} câu · {t.minutes} phút
+                </p>
               )}
             </button>
           );
@@ -225,13 +211,12 @@ function Setup({
         </Card>
       )}
 
-      <div className="mt-6 flex flex-col items-center gap-3 rounded-xl border border-dashed bg-muted/40 p-6 text-center sm:flex-row sm:text-left">
-        <Dices className="size-9 text-primary" />
+      <div className="mt-6 flex flex-col gap-3 border-t-2 border-foreground/80 pt-4 sm:flex-row sm:items-center">
         <div className="flex-1">
           <div className="font-bold">
-            {template.sections.reduce((n, s) => n + s.count, 0)} câu lớn · {nQuestions} câu hỏi · {minutes} phút
+            {nQuestions} câu hỏi · {minutes} phút
           </div>
-          <div className="text-sm text-muted-foreground">Điểm được quy đổi về thang 10. Bài làm được tự động lưu, có thể làm tiếp nếu lỡ thoát ra.</div>
+          <div className="text-sm text-muted-foreground">Chấm theo thang 10. Lỡ thoát ra vẫn làm tiếp được.</div>
         </div>
         <Button size="lg" disabled={!canStart} onClick={() => onDraw({ ...template, minutes }, sources, minutes)}>
           <Shuffle /> Bốc đề

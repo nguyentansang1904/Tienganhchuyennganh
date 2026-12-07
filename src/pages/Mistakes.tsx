@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { CheckCheck, NotebookPen, RotateCcw, Shuffle } from 'lucide-react';
-import { findQuestion, findSet, SOURCE_INFO } from '../data';
+import { findQuestion, findSet, setMeta } from '../data';
 import type { QuestionSet } from '../types';
 import { href } from '../lib/router';
 import { dismissMistake, getProgress, mistakeIds, useProgress } from '../lib/store';
@@ -28,9 +28,8 @@ export function MistakeList() {
   return (
     <div>
       <PageHeader
-        eyebrow="Sổ lỗi sai"
-        title="Ôn lại câu đã làm sai"
-        desc="Mọi câu trả lời sai (khi luyện tập hoặc thi thử) được tự động lưu ở đây. Làm đúng lại thì câu đó sẽ được gỡ khỏi sổ."
+        title="Sổ lỗi sai"
+        desc="Câu làm sai khi luyện tập hoặc thi thử tự được lưu ở đây. Làm đúng lại thì câu đó rời khỏi sổ."
       />
       {total === 0 ? (
         <EmptyState
@@ -54,8 +53,7 @@ export function MistakeList() {
             {groups.map(({ set, ids }) => (
               <Card key={set.id} className="p-4 sm:p-5">
                 <div className="mb-3 flex flex-wrap items-center gap-2">
-                  <Badge tone="primary">{SOURCE_INFO[set.source].short}</Badge>
-                  <span className="text-sm font-semibold text-muted-foreground">{set.label}</span>
+                  <span className="text-[13px] text-muted-foreground">{setMeta(set)}</span>
                   <span className="min-w-0 flex-1 truncate font-bold">{set.title}</span>
                   <LinkButton href={href(`/mistakes/${set.id}`)} size="sm">
                     <RotateCcw /> Làm lại {ids.length} câu

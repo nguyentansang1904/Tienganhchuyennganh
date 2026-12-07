@@ -38,7 +38,7 @@ export default function LessonReader({ passageId }: { passageId: string }) {
         <div>
           <div className="mb-5">
             <div className="mb-2 flex flex-wrap items-center gap-2">
-              <Badge tone="primary">Unit {passage.unitId}</Badge>
+              <Badge tone="primary">Chủ đề {passage.unitId}</Badge>
               <Badge>{words} từ</Badge>
               <Badge>~{Math.max(1, Math.round(words / 150))} phút đọc</Badge>
               {p.readPassages[passage.id] && (

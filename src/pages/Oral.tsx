@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, ChevronDown, Dices, Eye, KeyRound, ListTree, Mic, MicOff, PenLine, RotateCcw, Sparkles, Timer, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import RowLink from '../components/RowLink';
 import { findOral, ORAL_QUESTIONS } from '../data';
 import { keywordCoverage } from '../lib/grading';
 import { href, navigate } from '../lib/router';
@@ -46,66 +47,51 @@ function Highlighted({ text, keywords }: { text: string; keywords: string[] }) {
 export function OralList() {
   const p = useProgress();
   const groups = [
-    { title: 'Câu hỏi tổng quan theo Unit', desc: 'Khung trả lời: Định nghĩa → Thành phần/Phân loại → Ứng dụng dân sự → Ứng dụng quân sự', items: ORAL_QUESTIONS.filter((o) => o.no <= 10) },
-    { title: 'Giải thích thuật ngữ (có key words)', desc: 'Bắt buộc dùng đủ các key words thầy yêu cầu khi trả lời', items: ORAL_QUESTIONS.filter((o) => o.no > 10) },
+    { title: 'Câu hỏi tổng quan (câu 1–10)', desc: 'Trả lời theo khung: định nghĩa → thành phần → ứng dụng dân sự → ứng dụng quân sự.', items: ORAL_QUESTIONS.filter((o) => o.no <= 10) },
+    { title: 'Giải thích thuật ngữ (câu 11–30)', desc: 'Khi trả lời cần dùng đủ các từ khoá (key words) của câu hỏi.', items: ORAL_QUESTIONS.filter((o) => o.no > 10) },
   ];
   const practiced = ORAL_QUESTIONS.filter((o) => p.oral[o.id]).length;
 
   return (
     <div>
       <PageHeader
-        eyebrow="Vấn đáp"
-        title="Luyện vấn đáp & giải thích thuật ngữ"
-        desc="30 câu hỏi theo hướng dẫn của thầy (TA DHQS). Luyện nói bằng micro hoặc viết câu trả lời, hệ thống kiểm tra bạn đã dùng đủ key words chưa, sau đó so sánh với bài mẫu."
+        title="Vấn đáp"
+        desc="Nói vào micro hoặc gõ câu trả lời. Web kiểm tra bạn đã dùng đủ từ khoá chưa, rồi cho xem dàn ý và bài mẫu."
         actions={
           <Button size="lg" onClick={() => drawRandom()}>
             <Dices /> Bốc thăm câu hỏi
           </Button>
         }
       />
-      <Card className="mb-6 flex items-center gap-4 p-4">
-        <div className="flex-1">
-          <div className="mb-1.5 flex justify-between text-sm">
-            <span className="font-semibold">Đã luyện</span>
-            <span className="text-muted-foreground tabular-nums">
-              {practiced}/{ORAL_QUESTIONS.length} câu
-            </span>
-          </div>
-          <ProgressBar value={practiced / ORAL_QUESTIONS.length} tone="accent" />
-        </div>
-      </Card>
-
-      <div className="space-y-8">
+      <p className="mb-6 text-[13px] text-muted-foreground tabular-nums">
+        Đã luyện {practiced}/{ORAL_QUESTIONS.length} câu
+      </p>
+      <div className="space-y-9">
         {groups.map((g) => (
-          <div key={g.title}>
-            <h2 className="text-[15px] font-bold">{g.title}</h2>
-            <p className="mb-3 text-sm text-muted-foreground">{g.desc}</p>
-            <Card className="divide-y overflow-hidden">
+          <section key={g.title}>
+            <h2 className="font-bold">{g.title}</h2>
+            <p className="mb-2 text-[13px] text-muted-foreground">{g.desc}</p>
+            <div className="divide-y border-y">
               {g.items.map((o) => {
                 const st = p.oral[o.id];
                 return (
-                  <a key={o.id} href={href(`/oral/${o.id}`)} className="group flex items-start gap-3 px-4 py-3.5 hover:bg-muted/50">
-                    <div className="grid size-9 shrink-0 place-items-center rounded-lg bg-accent-soft text-sm font-bold text-accent-foreground">{o.no}</div>
-                    <div className="min-w-0 flex-1">
-                      <div className="text-[14px] leading-snug font-semibold group-hover:text-primary">{o.question}</div>
-                      <div className="mt-1.5 flex flex-wrap gap-1">
-                        {o.keywords.slice(0, 6).map((k) => (
-                          <span key={k} className="rounded bg-muted px-1.5 py-px text-[11px] font-medium text-muted-foreground">
-                            {k}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                    {st && (
-                      <Badge tone={st.best >= 0.8 ? 'success' : 'warning'} className="shrink-0">
-                        {Math.round(st.best * 100)}%
-                      </Badge>
-                    )}
-                  </a>
+                  <RowLink
+                    key={o.id}
+                    to={`/oral/${o.id}`}
+                    title={<span className="font-medium">{o.question}</span>}
+                    lead={<span className="w-7 shrink-0 self-start text-[15px] font-bold text-muted-foreground tabular-nums">{o.no}</span>}
+                    trail={
+                      st && (
+                        <span className={`shrink-0 text-xs font-semibold tabular-nums ${st.best >= 0.8 ? 'text-success' : 'text-warning'}`}>
+                          {Math.round(st.best * 100)}%
+                        </span>
+                      )
+                    }
+                  />
                 );
               })}
-            </Card>
-          </div>
+            </div>
+          </section>
         ))}
       </div>
     </div>
@@ -182,7 +168,7 @@ export function OralPractice({ id }: { id: string }) {
         <div className="border-b bg-muted p-5 sm:p-7">
           <div className="mb-3 flex items-center gap-2">
             <Badge tone="accent">Câu {q.no}</Badge>
-            {q.unitId && <Badge>Unit {q.unitId}</Badge>}
+            {q.unitId && <Badge>Chủ đề {q.unitId}</Badge>}
           </div>
           <div className="flex items-start gap-3">
             <h1 className="flex-1 font-serif text-xl leading-snug font-semibold text-balance sm:text-2xl">{q.question}</h1>
@@ -277,7 +263,7 @@ export function OralPractice({ id }: { id: string }) {
                 <RotateCcw /> Làm lại
               </Button>
               <Button size="sm" onClick={check} disabled={!live.trim()}>
-                <Sparkles /> Kiểm tra key words
+                <Sparkles /> Kiểm tra từ khoá
               </Button>
             </div>
           </div>
@@ -286,7 +272,7 @@ export function OralPractice({ id }: { id: string }) {
             <div className={cn('mt-4 rounded-lg p-4 animate-in fade-in slide-in-from-top-1', checked.ratio >= 0.8 ? 'bg-success-soft' : checked.ratio >= 0.5 ? 'bg-warning-soft' : 'bg-danger-soft')}>
               <div className="flex items-center justify-between gap-2">
                 <div className="font-bold">
-                  Đã dùng {checked.matched.length}/{q.keywords.length} key words
+                  Đã dùng {checked.matched.length}/{q.keywords.length} từ khoá
                 </div>
                 <div className="text-xl font-extrabold tabular-nums">{Math.round(checked.ratio * 100)}%</div>
               </div>

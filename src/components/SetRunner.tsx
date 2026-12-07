@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, BookOpenText, Highlighter, RotateCcw, Trophy } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { findPassage, SOURCE_INFO, VOCAB } from '../data';
+import { findPassage, setMeta, VOCAB } from '../data';
 import type { Grade, QuestionSet } from '../types';
 import { optionOrder } from '../lib/random';
 import { href } from '../lib/router';
@@ -121,9 +121,7 @@ export default function SetRunner({ set, backHref, nextHref }: { set: QuestionSe
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <div className="mb-1 text-[13px] text-muted-foreground">
-            {SOURCE_INFO[set.source].short}
-            {set.source !== 'lecture' && ` · ${set.label}`}
-            {set.unitId && ` · Chủ đề ${set.unitId}`}
+            {setMeta(set)}
           </div>
           <h1 className="text-2xl font-bold tracking-tight">{set.title}</h1>
         </div>

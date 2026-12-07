@@ -34,16 +34,16 @@ export const SECTION_INFO: Record<SectionKind, { name: string; instruction: stri
 export const TEMPLATES: ExamTemplate[] = [
   {
     id: 'standard',
-    name: 'Đề chuẩn (theo mẫu detienganh)',
-    desc: '2 bài đọc × 5 câu trắc nghiệm – đúng cấu trúc đề thi mẫu.',
+    name: 'Trắc nghiệm đọc hiểu',
+    desc: 'Giống đề thi thật: 2 bài đọc, mỗi bài 5 câu A, B, C, D.',
     minutes: 30,
     sections: [{ kind: 'mcq-reading', count: 2 }],
     recommended: true,
   },
   {
     id: 'v2',
-    name: 'Đề tự luận V2',
-    desc: 'Bài đọc ngắn + Bài đọc dài + Dịch Anh → Việt (theo ngân hàng đề V2).',
+    name: 'Tự luận và dịch',
+    desc: 'Một bài đọc ngắn, một bài đọc dài và 5 câu dịch sang tiếng Việt.',
     minutes: 60,
     sections: [
       { kind: 'short-reading', count: 1 },
@@ -53,8 +53,8 @@ export const TEMPLATES: ExamTemplate[] = [
   },
   {
     id: 'full',
-    name: 'Đề tổng hợp',
-    desc: '2 bài trắc nghiệm + 1 bài đọc ngắn + 1 bài dịch – luyện toàn diện.',
+    name: 'Tổng hợp',
+    desc: 'Cả hai dạng: 2 bài trắc nghiệm, 1 bài đọc ngắn và 5 câu dịch.',
     minutes: 60,
     sections: [
       { kind: 'mcq-reading', count: 2 },

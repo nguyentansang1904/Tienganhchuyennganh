@@ -110,7 +110,7 @@ function Flashcards({ words }: { words: VocabEntry[] }) {
                 isBack ? 'flip-back bg-primary-soft' : 'bg-card',
               )}
             >
-              <Badge className="absolute top-4 left-4">Unit {current.unitId}</Badge>
+              <Badge className="absolute top-4 left-4">Chủ đề {current.unitId}</Badge>
               <div className="absolute top-4 right-4 flex gap-0.5" title={`Mức độ nhớ: ${box}/5`}>
                 {Array.from({ length: 5 }, (_, i) => (
                   <span key={i} className={cn('h-1.5 w-3 rounded-full', i < box ? 'bg-success' : 'bg-muted')} />
@@ -280,7 +280,7 @@ function VocabList({ words }: { words: VocabEntry[] }) {
                 <div className="text-[14px] font-semibold">{w.term}</div>
                 <div className="text-[13.5px] text-muted-foreground">{w.meaning}</div>
               </div>
-              <Badge className="hidden sm:inline-flex">U{w.unitId}</Badge>
+              <Badge className="hidden sm:inline-flex">Chủ đề {w.unitId}</Badge>
               <div className="flex gap-0.5" title={`Mức độ nhớ ${box}/5`}>
                 {Array.from({ length: 5 }, (_, i) => (
                   <span key={i} className={cn('h-1.5 w-2 rounded-full', i < box ? 'bg-success' : 'bg-muted')} />
@@ -306,25 +306,19 @@ export default function Vocabulary({ unitId }: { unitId?: number }) {
   return (
     <div>
       <PageHeader
-        eyebrow="Từ vựng"
-        title="Thuật ngữ chuyên ngành"
-        desc="Học bằng thẻ ghi nhớ với lịch lặp lại ngắt quãng (Leitner): từ nào chưa nhớ sẽ xuất hiện lại sớm, từ đã thuộc sẽ giãn dần."
+        title="Từ vựng"
+        desc="Lật thẻ để xem nghĩa rồi tự chấm. Từ chưa nhớ sẽ quay lại sớm, từ đã thuộc sẽ cách lâu hơn."
       />
-      <div className="mb-5 grid gap-3 sm:grid-cols-3">
-        <Card className="p-4">
-          <div className="text-xs font-semibold text-muted-foreground">Tổng số từ</div>
-          <div className="text-2xl font-extrabold tabular-nums">{words.length}</div>
-        </Card>
-        <Card className="p-4">
-          <div className="text-xs font-semibold text-muted-foreground">Đã học</div>
-          <div className="text-2xl font-extrabold tabular-nums">{learned}</div>
-          <ProgressBar className="mt-2" value={learned / words.length} />
-        </Card>
-        <Card className="p-4">
-          <div className="text-xs font-semibold text-muted-foreground">Đã thuộc</div>
-          <div className="text-2xl font-extrabold text-success tabular-nums">{mastered}</div>
-          <ProgressBar className="mt-2" value={mastered / words.length} tone="success" />
-        </Card>
+      <div className="mb-6">
+        <div className="mb-1.5 flex flex-wrap justify-between gap-x-4 text-[13px] text-muted-foreground tabular-nums">
+          <span>
+            <b className="text-foreground">{words.length}</b> từ
+          </span>
+          <span>
+            Đã học <b className="text-foreground">{learned}</b> · Đã thuộc <b className="text-success">{mastered}</b>
+          </span>
+        </div>
+        <ProgressBar value={mastered / words.length} tone="success" />
       </div>
 
       <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -340,13 +334,13 @@ export default function Vocabulary({ unitId }: { unitId?: number }) {
         <select
           value={unitId ?? ''}
           onChange={(e) => navigate(e.target.value ? `/vocab/unit/${e.target.value}` : '/vocab')}
-          className="h-9 rounded-lg border bg-card px-3 text-sm font-medium"
-          aria-label="Lọc theo Unit"
+          className="h-11 rounded-md border bg-card px-3 text-sm font-medium sm:h-9"
+          aria-label="Lọc theo chủ đề"
         >
-          <option value="">Tất cả Unit</option>
+          <option value="">Tất cả chủ đề</option>
           {UNITS.map((u) => (
             <option key={u.id} value={u.id}>
-              Unit {u.id}: {u.title}
+              Chủ đề {u.id}: {u.title}
             </option>
           ))}
         </select>

@@ -10,7 +10,7 @@ Tiến độ học lưu trên trình duyệt của từng máy.
 
 1. **Lộ trình**: học lần lượt 10 chủ đề. Mỗi chủ đề: từ vựng → bài đọc → trắc nghiệm → tự luận và dịch → học thuộc → kiểm tra.
 2. **Học thuộc**: toàn bộ câu hỏi kèm đáp án theo chủ đề, che đáp án để tự nhớ lại, in được ra giấy.
-3. **Thi thử**: bốc đề có hẹn giờ (trắc nghiệm đọc hiểu; tự luận và dịch; tổng hợp; tuỳ chỉnh).
+3. **Thi thử**: bốc đề có hẹn giờ (trắc nghiệm đọc hiểu; tự luận và dịch; tổng hợp; tự chọn).
 
 Đạt chủ đề khi bài kiểm tra từ 8 điểm. Câu tự luận và câu dịch được chấm gợi ý tự động, nên đối chiếu đáp án để tự chấm lại.
 

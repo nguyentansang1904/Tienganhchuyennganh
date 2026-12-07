@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Check, ChevronDown, Eye, EyeOff, Info, Library, Search, Target } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { ALL_SETS, SOURCE_INFO } from '../data';
+import { ALL_SETS, setMeta, SOURCE_INFO } from '../data';
 import type { QuestionSet, SetSource } from '../types';
 import { optionOrder } from '../lib/random';
 import { href } from '../lib/router';
@@ -83,9 +83,8 @@ export default function Bank() {
   return (
     <div>
       <PageHeader
-        eyebrow="Ngân hàng đề"
-        title="Tra cứu toàn bộ đề & đáp án"
-        desc="Gồm đề mẫu, câu hỏi soạn từ bài giảng và ngân hàng đề V2 (đọc ngắn, đọc dài, dịch). Tìm nhanh theo từ khoá trong bài đọc, câu hỏi hoặc đáp án."
+        title="Ngân hàng đề"
+        desc="Toàn bộ đề kèm đáp án. Gõ từ khoá để tìm trong bài đọc, câu hỏi và đáp án."
         actions={
           <Button variant="secondary" onClick={() => setShowAnswers((s) => !s)}>
             {showAnswers ? <EyeOff /> : <Eye />} {showAnswers ? 'Ẩn đáp án' : 'Hiện đáp án'}
@@ -116,17 +115,16 @@ export default function Bank() {
       {sets.length === 0 ? (
         <EmptyState icon={Library} title="Không tìm thấy kết quả" desc="Thử từ khoá khác hoặc chọn nguồn đề khác." />
       ) : (
-        <div className="space-y-2.5">
+        <div className="space-y-2">
           {sets.map((s) => {
             const isOpen = open === s.id;
             return (
               <Card key={s.id} className="overflow-hidden">
                 <button type="button" onClick={() => setOpen(isOpen ? null : s.id)} className="flex w-full items-center gap-3 px-5 py-3.5 text-left hover:bg-muted/40">
-                  <Badge tone="primary" className="shrink-0">
-                    {SOURCE_INFO[s.source].short}
-                  </Badge>
-                  <span className="shrink-0 text-sm font-semibold text-muted-foreground">{s.label}</span>
-                  <span className="min-w-0 flex-1 truncate font-semibold">{s.title}</span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate font-semibold">{s.title}</span>
+                    <span className="block text-[13px] text-muted-foreground">{setMeta(s)}</span>
+                  </span>
                   <span className="hidden text-xs text-muted-foreground sm:block">{s.questions.length} câu</span>
                   <ChevronDown className={cn('size-4 shrink-0 text-muted-foreground transition-transform', isOpen && 'rotate-180')} />
                 </button>
