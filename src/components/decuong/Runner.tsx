@@ -1,8 +1,10 @@
-// Luyện từng câu một: trắc nghiệm chọn là biết đúng sai; câu còn lại tự nhớ, xem đáp án rồi tự chấm.
+// Luyện từng câu một: trắc nghiệm chọn là biết đúng sai; câu gõ đáp án được chấm % khớp;
+// không gõ thì xem đáp án rồi tự chấm.
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, BookOpenText, Check, Eye, RotateCcw, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { dcSetByKey, type DcItem } from '../../data/decuong';
+import { gradeDc, type DcGrade } from '../../lib/decuongGrade';
 import { optionOrder } from '../../lib/random';
 import { finishDecuongRound, recordDecuong } from '../../lib/store';
 import { Button, Card, LinkButton, ProgressBar } from '../kit';
@@ -17,6 +19,47 @@ const PLACEHOLDER: Record<DcItem['part'], string> = {
   'tu-luan': 'Gõ các ý chính bạn nhớ',
   'tu-vung': 'Gõ nghĩa tiếng Việt',
 };
+
+const VERDICT = {
+  dung: { label: 'Đúng', box: 'border-success bg-success-soft', text: 'text-success', bar: 'bg-success' },
+  gan: { label: 'Gần đúng', box: 'border-warning bg-warning-soft', text: 'text-warning', bar: 'bg-warning' },
+  sai: { label: 'Chưa đúng', box: 'border-danger bg-danger-soft', text: 'text-danger', bar: 'bg-danger' },
+};
+
+/** Kết quả chấm câu tự gõ: % khớp, đúng hay chưa, còn thiếu gì. */
+function Score({ item, result, counted, onToggle }: { item: DcItem; result: DcGrade; counted: boolean; onToggle: () => void }) {
+  const v = VERDICT[result.verdict];
+  const what = item.essay ? 'Đủ ý chính' : 'Độ khớp';
+  return (
+    <div className={cn('rounded-lg border p-3', v.box)}>
+      <div className="flex items-baseline justify-between gap-3">
+        <span className={cn('text-lg font-bold', v.text)}>{v.label}</span>
+        <span className="text-[13px] text-muted-foreground">
+          {what} <b className={cn('text-2xl tabular-nums', v.text)}>{result.percent}%</b>
+        </span>
+      </div>
+      <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-card">
+        <div className={cn('h-full rounded-full', v.bar)} style={{ width: `${result.percent}%` }} />
+      </div>
+      {result.missing.length > 0 && result.verdict !== 'dung' && (
+        <div className="mt-2 text-[14px] leading-relaxed">
+          <span className="text-muted-foreground">Còn thiếu: </span>
+          <span lang={item.part === 'tu-vung' ? 'vi' : 'en'}>
+            {result.missing.slice(0, 8).join(item.essay ? '; ' : ', ')}
+            {result.missing.length > 8 && ` … (+${result.missing.length - 8})`}
+          </span>
+        </div>
+      )}
+      {/* Máy chỉ so từ ngữ nên người học được chấm lại */}
+      <div className="mt-1.5 flex flex-wrap items-center justify-between gap-x-3 text-[13px] text-muted-foreground">
+        <span>{counted ? 'Được tính là đúng.' : 'Chưa tính điểm, sẽ cần ôn lại.'}</span>
+        <button type="button" className="min-h-9 font-semibold text-foreground underline underline-offset-4" onClick={onToggle}>
+          {counted ? 'Tính là chưa đúng' : 'Mình đúng ý, tính là đúng'}
+        </button>
+      </div>
+    </div>
+  );
+}
 
 export interface RunnerProps {
   items: DcItem[];
@@ -34,6 +77,7 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
   const [shown, setShown] = useState(false);
   const [draft, setDraft] = useState('');
   const [results, setResults] = useState<Record<string, 0 | 1>>({});
+  const [typed, setTyped] = useState<Record<string, { text: string; percent: number }>>({});
   const [passageOpen, setPassageOpen] = useState(false);
   const top = useRef<HTMLDivElement>(null);
   const full = useRef(true); // lượt đang làm có đủ cả đề không
@@ -43,6 +87,7 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
   const passage = item && dcSetByKey(item.setKey).passage;
   const order = item?.options ? optionOrder(item.id, item.options.length, seed) : [];
   const revealed = item?.options ? picked !== undefined : shown;
+  const result = item && !item.options && shown && draft.trim() ? gradeDc(item, draft) : undefined;
 
   const grade = (value: 0 | 1) => {
     recordDecuong({ [item.id]: value });
@@ -65,6 +110,16 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
     requestAnimationFrame(() => top.current?.scrollIntoView({ block: 'start' }));
   };
 
+  // Có gõ thì chấm luôn và ghi kết quả; để trống thì chỉ mở đáp án để tự chấm
+  const reveal = () => {
+    if (draft.trim()) {
+      const { percent, verdict } = gradeDc(item, draft);
+      grade(verdict === 'dung' ? 1 : 0);
+      setTyped((t) => ({ ...t, [item.id]: { text: draft, percent } }));
+    }
+    setShown(true);
+  };
+
   const self = (value: 0 | 1) => {
     grade(value);
     advance();
@@ -76,6 +131,7 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
     setIndex(0);
     setSeed((s) => s + 1);
     setResults({});
+    setTyped({});
   };
 
   // Phím tắt cho máy tính: 1–4 hoặc A–D để chọn, Enter để xem đáp án / sang câu
@@ -88,11 +144,11 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
       const key = e.key.toLowerCase();
       const n = '1234'.indexOf(key) >= 0 ? '1234'.indexOf(key) : 'abcd'.indexOf(key);
       if (item.options && picked === undefined && n >= 0) return pick(order[n]);
-      if (!item.options && shown && (key === '1' || key === '2')) return self(key === '1' ? 0 : 1);
+      if (!item.options && shown && !result && (key === '1' || key === '2')) return self(key === '1' ? 0 : 1);
       if (key !== 'enter' && key !== ' ') return;
       e.preventDefault();
-      if (!item.options && !shown) setShown(true);
-      else if (item.options && picked !== undefined) advance();
+      if (!item.options && !shown) reveal();
+      else if (result || (item.options && picked !== undefined)) advance();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -140,6 +196,11 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
               {wrong.map((q) => (
                 <li key={q.id} className="py-3 text-[14.5px]">
                   <div className="font-semibold">{q.prompt}</div>
+                  {typed[q.id] && (
+                    <div className="text-muted-foreground">
+                      Bạn viết (khớp {typed[q.id].percent}%): {typed[q.id].text}
+                    </div>
+                  )}
                   <div className="text-success">{q.answer}</div>
                 </li>
               ))}
@@ -226,12 +287,22 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
           ) : (
             !shown && (
               <>
-                <p className="mb-2 text-[13.5px] text-muted-foreground">Tự trả lời trong đầu (hoặc gõ nháp), rồi bấm xem đáp án.</p>
+                <p className="mb-2 text-[13.5px] text-muted-foreground">
+                  Gõ câu trả lời để được chấm % khớp. Chưa nhớ thì để trống và xem đáp án.
+                </p>
                 <textarea
                   value={draft}
                   onChange={(e) => setDraft(e.target.value)}
-                  rows={long ? 3 : 2}
-                  placeholder={`${PLACEHOLDER[item.part]} (không bắt buộc)`}
+                  onKeyDown={(e) => {
+                    // Enter để chấm; bài tự luận cần xuống dòng nên dùng Ctrl + Enter
+                    if (e.key !== 'Enter' || e.shiftKey || e.nativeEvent.isComposing) return;
+                    if (item.essay && !e.ctrlKey && !e.metaKey) return;
+                    e.preventDefault();
+                    if (draft.trim()) reveal();
+                  }}
+                  rows={item.essay ? 5 : long ? 3 : 2}
+                  aria-label={PLACEHOLDER[item.part]}
+                  placeholder={PLACEHOLDER[item.part]}
                   className="w-full resize-y rounded-lg border bg-card px-3 py-2.5 text-base leading-relaxed focus:border-primary focus:outline-none"
                 />
               </>
@@ -246,10 +317,13 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
                 </div>
               ) : (
                 <>
+                  {result && (
+                    <Score item={item} result={result} counted={results[item.id] === 1} onToggle={() => grade(results[item.id] === 1 ? 0 : 1)} />
+                  )}
                   {draft.trim() && (
                     <div className="border-l-[3px] border-input pl-3 text-[14.5px]">
                       <div className="text-[13px] text-muted-foreground">Bạn đã viết</div>
-                      {draft}
+                      <div className="whitespace-pre-wrap">{draft}</div>
                     </div>
                   )}
                   <div>
@@ -282,8 +356,20 @@ export default function Runner({ items, setKey, backHref, next }: RunnerProps) {
                 {index + 1 === queue.length ? 'Xem kết quả' : 'Câu tiếp theo'} <ArrowRight />
               </Button>
             ) : !shown ? (
-              <Button size="lg" className="w-full" onClick={() => setShown(true)}>
-                <Eye /> Xem đáp án
+              <Button size="lg" className="w-full" onClick={reveal}>
+                {draft.trim() ? (
+                  <>
+                    <Check /> Chấm điểm
+                  </>
+                ) : (
+                  <>
+                    <Eye /> Xem đáp án
+                  </>
+                )}
+              </Button>
+            ) : result ? (
+              <Button size="lg" className="w-full" onClick={advance}>
+                {index + 1 === queue.length ? 'Xem kết quả' : 'Câu tiếp theo'} <ArrowRight />
               </Button>
             ) : (
               <div className="grid grid-cols-2 gap-2">

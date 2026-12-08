@@ -8,7 +8,7 @@ Tiến độ học lưu trên trình duyệt của từng máy.
 
 ## Cách ôn
 
-**Đề cương** (menu riêng): nguyên bộ đề cương ôn thi gồm bài đọc dài, bài đọc ngắn, dịch, 30 câu tự luận, từ vựng và bảng đáp án tóm tắt. Mỗi đề có hai chế độ: Học (đáp án hiện sẵn, bài đọc tô vàng) và Luyện (che đáp án).
+**Đề cương** (menu riêng): nguyên bộ đề cương ôn thi gồm bài đọc dài, bài đọc ngắn, dịch, 30 câu tự luận, từ vựng và bảng đáp án tóm tắt. Mỗi đề có hai chế độ: Học (đáp án hiện sẵn, bài đọc tô vàng) và Luyện (che đáp án). Khi luyện, câu gõ đáp án được chấm % khớp và báo Đúng / Gần đúng / Chưa đúng (`src/lib/decuongGrade.ts`); máy chỉ so từ ngữ nên người học được chấm lại.
 
 Các mục còn lại:
 

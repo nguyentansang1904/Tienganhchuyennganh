@@ -65,3 +65,67 @@ test('lưu câu thuộc / chưa thuộc, đếm lượt ôn và gợi ý đề t
   resetProgress();
   assert.deepEqual(getProgress().decuong, { last: {}, rounds: {} });
 });
+
+// ---------- Chấm độ khớp câu tự gõ ----------
+const { gradeDc } = await import('../src/lib/decuongGrade');
+const typed = DC_ITEMS.filter((i) => !i.options);
+const item = (id: string) => DC_ITEMS.find((i) => i.id === id)!;
+const check = (id: string, text: string) => gradeDc(item(id), text);
+
+test('gõ đúng nguyên đáp án thì được 100% ở mọi câu', () => {
+  const bad = typed
+    .map((i) => {
+      const text = i.essay
+        ? [...i.essay.bullets, i.essay.keywords, ...(i.essay.table ?? []).flatMap((r) => [...r.pros, ...r.cons])].join(' ').replaceAll('**', '')
+        : i.answer;
+      return { id: i.id, ...gradeDc(i, text) };
+    })
+    .filter((r) => r.percent !== 100 || r.verdict !== 'dung')
+    .map((r) => `${r.id} ${r.percent}% thiếu: ${r.missing.join('|')}`);
+  assert.deepEqual(bad, []);
+});
+
+test('gõ linh tinh hoặc chép cả bài đọc thì không được tính đúng', () => {
+  for (const i of typed) assert.equal(gradeDc(i, 'xyz qwerty').verdict, 'sai', i.id);
+  const passage = findDcSet('doc-ngan', '05')!.passage!.flatMap((p) => p.map(([t]) => t)).join(' ');
+  assert.notEqual(check('doc-ngan-05-4', passage).verdict, 'dung');
+});
+
+test('con số phải đúng tuyệt đối', () => {
+  assert.equal(check('doc-ngan-04-3', '25,000 stations').verdict, 'sai');
+  assert.equal(check('doc-ngan-04-3', '250000').verdict, 'dung');
+  assert.equal(check('doc-ngan-05-2', '240,000 centimeters').verdict, 'sai');
+  assert.equal(check('doc-ngan-01-1', '2').verdict, 'dung');
+  assert.equal(check('doc-ngan-01-4', 'in 1980s').verdict, 'dung');
+});
+
+test('thiếu hoặc thừa chữ phủ định thì không đúng', () => {
+  assert.notEqual(check('doc-ngan-05-5', 'Spatial scale is rigidly defined').verdict, 'dung');
+  assert.equal(check('doc-ngan-05-5', 'It is not rigidly defined').verdict, 'dung');
+});
+
+test('bỏ qua lỗi chính tả có sẵn trong đề và lỗi gõ nhỏ, không nhầm từ trái nghĩa', () => {
+  assert.equal(check('doc-dai-09-4', 'Annually').verdict, 'dung');
+  assert.equal(check('doc-ngan-02-1', 'The French word Géomatique').verdict, 'dung');
+  assert.equal(check('doc-dai-10-1', 'on a flat two-dimensional surface').verdict, 'dung');
+  assert.equal(check('doc-ngan-05-3', 'Smaller').verdict, 'sai');
+  assert.equal(check('doc-ngan-09-5', 'decreases toward the poles').verdict === 'dung', false);
+});
+
+test('trả lời một phần thì ra gần đúng và chỉ ra chỗ thiếu', () => {
+  const r = check('doc-ngan-10-3', 'polar');
+  assert.equal(r.percent, 50);
+  assert.equal(r.verdict, 'gan');
+  assert.deepEqual(r.missing, ['regions']);
+});
+
+test('từ vựng: nghĩa nào cũng được khi từ có một vế, đủ hai vế khi từ ghép "/"', () => {
+  const word = (term: string) => DC_ITEMS.find((i) => i.part === 'tu-vung' && i.prompt === term)!;
+  assert.equal(gradeDc(word('Hazard'), 'thiên tai').verdict, 'dung');
+  assert.notEqual(gradeDc(word('Latitude / Longitude'), 'vĩ độ').verdict, 'dung');
+  assert.equal(gradeDc(word('Geomatics'), 'địa tin học').verdict, 'dung');
+});
+
+test('tự luận: chỉ nhắc từ khoá chung chung thì chưa đạt', () => {
+  assert.notEqual(check('tu-luan-3-10', 'spatial data, vector data, raster data').verdict, 'dung');
+});

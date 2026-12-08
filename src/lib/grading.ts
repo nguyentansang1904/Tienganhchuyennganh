@@ -10,7 +10,7 @@ const EN_STOP = new Set(
 );
 const VI_STOP = new Set('và của là các những được một trong cho với để thì mà này đó có ở như về từ theo khi đã sẽ đang nó bởi'.split(' '));
 
-const NUM_WORDS: Record<string, string> = {
+export const NUM_WORDS: Record<string, string> = {
   one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
   twenty: '20', hundred: '100', thousand: '1000',
 };

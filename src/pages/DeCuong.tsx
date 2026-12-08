@@ -50,7 +50,7 @@ function Rounds({ n }: { n: number }) {
 // ---------- Trang chính ----------
 const STEPS = [
   { title: 'Học', desc: 'Mở một đề: bài đọc đã tô vàng câu chứa đáp án, đáp án hiện sẵn bên dưới.' },
-  { title: 'Luyện', desc: 'Chuyển sang "2. Luyện". Làm từng câu, hết đề thì làm lại những câu sai.' },
+  { title: 'Luyện', desc: 'Chuyển sang "2. Luyện". Gõ đáp án để được chấm % khớp, hết đề thì làm lại những câu sai.' },
   { title: 'Thi thử', desc: 'Bốc ngẫu nhiên 15 câu để biết mình đã thuộc đến đâu.' },
 ];
 
