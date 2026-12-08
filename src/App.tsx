@@ -13,6 +13,7 @@ import Vocabulary from './pages/Vocabulary';
 import Exam from './pages/Exam';
 import { OralList, OralPractice } from './pages/Oral';
 import Bank from './pages/Bank';
+import DeCuong from './pages/DeCuong';
 import { MistakeList, MistakeRetry } from './pages/Mistakes';
 import { AttemptReview, HistoryList } from './pages/History';
 import Settings from './pages/Settings';
@@ -27,6 +28,8 @@ function Routes() {
     case 'lessons':
       if (!a) return <Home />;
       return b ? <TopicSet unitId={Number(a)} setId={b} /> : <Topic key={a} unitId={Number(a)} />;
+    case 'de-cuong':
+      return <DeCuong a={a} b={b} />;
     case 'review':
       return <Review key={a} unitId={Number(a ?? 1)} />;
     case 'more':

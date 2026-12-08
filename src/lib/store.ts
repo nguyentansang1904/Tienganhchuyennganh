@@ -21,6 +21,8 @@ export interface ProgressState {
   oral: Record<string, OralStat>;
   activity: Record<string, number>; // "YYYY-MM-DD" → số hoạt động trong ngày
   bookmarks: string[];
+  /** Mục Đề cương: kết quả lần gần nhất của từng câu (0 = chưa thuộc) và số lượt ôn của từng đề. */
+  decuong: { last: Record<string, 0 | 1>; rounds: Record<string, number> };
 }
 
 const empty = (): ProgressState => ({
@@ -31,6 +33,7 @@ const empty = (): ProgressState => ({
   oral: {},
   activity: {},
   bookmarks: [],
+  decuong: { last: {}, rounds: {} },
 });
 
 function load(): ProgressState {
@@ -155,6 +158,16 @@ export function recordOral(id: string, coverage: number) {
     oral: { ...state.oral, [id]: { practiced: o.practiced + 1, best: Math.max(o.best, coverage), lastAt: Date.now() } },
     activity: bump(state.activity),
   });
+}
+
+// ---------- Đề cương ----------
+export function recordDecuong(results: Record<string, 0 | 1>) {
+  const d = state.decuong;
+  commit({ ...state, decuong: { ...d, last: { ...d.last, ...results } }, activity: bump(state.activity, Object.keys(results).length) });
+}
+export function finishDecuongRound(setKey: string) {
+  const d = state.decuong;
+  commit({ ...state, decuong: { ...d, rounds: { ...d.rounds, [setKey]: (d.rounds[setKey] ?? 0) + 1 } } });
 }
 
 // ---------- Thống kê ----------

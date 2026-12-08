@@ -1,4 +1,4 @@
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, ChevronRight, GraduationCap } from 'lucide-react';
 import { STATS, UNITS } from '../data';
 import { href } from '../lib/router';
 import { mistakeIds, useProgress, type ProgressState } from '../lib/store';
@@ -26,6 +26,14 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-10">
+      <a href={href('/de-cuong')} className="flex items-center gap-3 rounded-lg bg-primary px-4 py-3.5 text-primary-foreground hover:bg-primary-strong">
+        <GraduationCap className="size-7 shrink-0" aria-hidden />
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">Đề cương thi Tiếng Anh chuyên ngành</span>
+          <span className="block text-[13px] opacity-90">Nguyên bộ đề kèm đáp án. Sắp thi thì học ở đây trước.</span>
+        </span>
+        <ChevronRight className="size-5 shrink-0" aria-hidden />
+      </a>
       <header className="relative border-b pb-8">
         <Contours className="pointer-events-none absolute -top-4 right-0 hidden h-44 opacity-45 sm:block" />
         <div className="relative">

@@ -1,0 +1,3635 @@
+{
+ "long": [
+  {
+   "no": "01",
+   "title": "Global Positioning System",
+   "passage": [
+    [
+     [
+      "Global Positioning System (GPS) is a constellation of about 24 satellites which are orbiting the Earth every 12 hours at an",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "altitude of ~20.200km.",
+      "1"
+     ],
+     [
+      " These satellites broadcast signals, which are used to derive precise timing, location, and velocity information. The derived information can then be clubbed with other systems, such as communication devices, computers, and software to perform a variety of functions. With equipment ranging from hand-held receivers to rack-mounted electronics, the signals of GPS can be used by anyone, anytime, anywhere in the world.",
+      null
+     ]
+    ],
+    [
+     [
+      "GPS technology consisting of space, control and user segments",
+      "2"
+     ],
+     [
+      " enables people to precisely know where they are on the surface of the Earth. Prior to GPS, positions were being established by complex procedure of relative and absolute measurements of directions and distances.",
+      null
+     ]
+    ],
+    [
+     [
+      "Real world applications of GPS fall into following five abroad categories:",
+      null
+     ]
+    ],
+    [
+     [
+      "Location: determining a basic position",
+      null
+     ]
+    ],
+    [
+     [
+      "Navigation: getting from one location to another",
+      "3"
+     ]
+    ],
+    [
+     [
+      "Tracking: monitoring the movement of people, animals and goods",
+      null
+     ]
+    ],
+    [
+     [
+      "Mapping: creating maps of the world",
+      null
+     ]
+    ],
+    [
+     [
+      "One of the applications of GPS gaining momentum is the Location Based Services (LBS). LBS are geoinformation services that can provide locationware information based on the user’s current postion. ",
+      null
+     ],
+     [
+      "LBS are primarily used in emergency services.",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "However, these are also used to provide information on nearby public resources",
+      "4"
+     ],
+     [
+      " (such as fuel stations, bus stops, ATM machines, etc.), for map and navigation services (such as in vehicles), and even for locating friends though your mobiles. ",
+      null
+     ],
+     [
+      "GAGAN (GPS Aided Geo Augmented Navigation or GPS and Geo Augmented Navigation system) is a planned",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "implementation of a regional Satellite Based Augmentation System (SBAS) by the Indian government.",
+      "5"
+     ],
+     [
+      " The project is being implemented by the Airport Authority of India with the help of the Indian Space Research Organisation’s (ISRO) technology and space support. Its aim is to provide navigation system for all phases of flight over the Indian airspace and in the adjoining area.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is GPS?",
+     "options": [
+      "A constellation of about 4 satellites",
+      "A constellation of about 14 satellites",
+      "A constellation of about 24 satellites",
+      "A constellation of about 10 satellites"
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "Which segment does GPS technology NOT consist of?",
+     "options": [
+      "User segment",
+      "Control segment",
+      "Space segment",
+      "Information segment"
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is application of GPS?",
+     "options": [
+      "Navigation",
+      "Interpreting",
+      "Presentation",
+      "Communication"
+     ],
+     "answerIndex": 0,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is NOT true about LBS?",
+     "options": [
+      "One of the applications of GPS gaining momentum",
+      "Are only used in emergency services",
+      "Are geoinformation services",
+      "Are primarily used in emergency services"
+     ],
+     "answerIndex": 1,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is GAGAN?",
+     "options": [
+      "A planned implementation of a regional Satellite Based Augmentation System (SBAS) by the China government",
+      "A planned implementation of a regional Satellite Based Augmentation System (SBAS) by the Vietnamese government",
+      "A planned implementation of a regional Satellite Based Augmentation System (SBAS) by the Indian government",
+      "A planned implementation of a regional Satellite Based Augmentation System (SBAS) by the American government"
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "02",
+   "title": "Geographic coordinate system",
+   "passage": [
+    [
+     [
+      "The geographic coordinate system is the reference system for locating spatial features on the Earth’s surface.",
+      "1"
+     ],
+     [
+      " The geographic coordinate system is defined by longitude and latitude. Both longitude and latitude are angular measures: longitude measures the angle east or west from the prime meridian, and latitude measures the angle north or south of the equatorial plane.",
+      null
+     ]
+    ],
+    [
+     [
+      "Meridians are lines of equal longitude.",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "The prime meridian passes through Greenwich, England, and has the reading of 0°.",
+      "3"
+     ],
+     [
+      " Using the prime meridian as a reference, we can measure the longitude value of a point on the Earth’s surface as 0° to 180° east or west of the prime meridian. Meridians are therefore used for measuring location in the E–W direction. Parallels are lines of equal latitude. Using the equator as 0° latitude, we can measure the latitude value of a point as 0° to 90° north or south of the equator. Parallels are therefore used for measuring location in the N–S direction. ",
+      null
+     ],
+     [
+      "A point location denoted by (120° W,",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "60° N) means that it is 120° west of the prime meridian and 60° north of the equator.",
+      "4"
+     ]
+    ],
+    [
+     [
+      "The prime meridian and the equator serve as the baselines of the geographic coordinate system. The notation of geographic coordinates is therefore like plane coordinates: longitude values are equivalent to x values and latitude values are equivalent to y values. And, as with x-, y-coordinates, it is conventional in GIS to enter longitude and latitude values with positive or negative signs. Longitude values are positive in the eastern hemisphere and negative in the western hemisphere. Latitude values are positive if north of the equator, and negative if south of the equator.",
+      null
+     ]
+    ],
+    [
+     [
+      "The angular measures of longitude and latitude may be expressed in degrees-minutes-seconds (DMS), decimal degrees (DD),",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "or radians (rad).",
+      "5"
+     ],
+     [
+      " Given that 1 degree equals 60 minutes and 1 minute equals 60 seconds, we can convert between DMS and DD. For example, a latitude value of 45°52'30\" would be equal to 45.875° (45 + 52/60 + 30/3600).",
+      null
+     ]
+    ],
+    [
+     [
+      "Radians are typically used in computer programs. One radian equals 57.2958°, and one degree equals 0.01745 rad.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is geographic coordinate system?",
+     "options": [
+      "The reference system for locating spatial features on the Mars’s surface",
+      "The reference system for locating spatial features on the Sun’s surface",
+      "The reference system for locating spatial features on the Moon’s surface",
+      "The reference system for locating spatial features on the Earth’s surface"
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What are meridians?",
+     "options": [
+      "Lines of equal longitude",
+      "Lines of equal elevation",
+      "Lines of equal latitude",
+      "Lines of unequal longitude"
+     ],
+     "answerIndex": 0,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "Where does the prime meridian pass through?",
+     "options": [
+      "Hon Dau, Hai Phong",
+      "Greenwich, England",
+      "Paris, France",
+      "Vientiane, Laos"
+     ],
+     "answerIndex": 1,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "Given that a location is (112o W, 34o S). Explain the meaning of the given coordinate?",
+     "options": [
+      "It is 120° north of the prime meridian and 60° west of the equator.",
+      "It is 120° west of the equator and 60° north of the prime meridian.",
+      "It is 120° west of the prime meridian and 60° north of the equator.",
+      "It is 120° east of the prime meridian and 60° south of the equator."
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": "Đề gốc ghi toạ độ (112°W, 34°S) nhưng các lựa chọn lại dùng ví dụ trong bài (120°W, 60°N). Đáp án gốc = lựa chọn “120° west of the prime meridian and 60° north of the equator”."
+    },
+    {
+     "prompt": "What are the possible measurement of the angular of longitude and latitude ?",
+     "options": [
+      "Only DD and rad",
+      "Only DMS and rad",
+      "Only DMS and DD",
+      "DMS, DD and rad"
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "03",
+   "title": "Geographic Information System",
+   "passage": [
+    [
+     [
+      "Geographic Information System (GIS) integrates hardware, software, and data for capturing, managing, analysing, and",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "displaying all forms of geographically referenced information.",
+      "1"
+     ],
+     [
+      " GIS has been defined based on its different aspects i.e. the tools, the organisation and the spatial database.",
+      null
+     ]
+    ],
+    [
+     [
+      "GIS allows us to view, understand, question, interpret, and visualise data in many ways that reveal relationships, patterns, and trends in the form of maps, globes, reports, and charts. A GIS helps you answer questions and solve problems by looking at your data in a way that is quickly understood and easily shared. ",
+      null
+     ],
+     [
+      "The components of GIS include: the computer systems, the",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "software, spatial data, data management and analysis procedures, and the people to operate the GIS.",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Data forms the major",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "component of GIS.",
+      "3"
+     ],
+     [
+      " With recent developments in remote sensing and GPS technologies, large volume of high resolution data is widely available at affordable cost. The remote sensing data and GPS data are used as input in GIS. Computer hardware and software components are required for data entry, data storage, data processing, and analysis and also for producing outputs. GIS is of no use if people and the organisations in which they work are not properly oriented towards GIS.",
+      null
+     ]
+    ],
+    [
+     [
+      "Finally, the information generated in GIS is communicated through network.",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "GIS has been traditionally used as a tool for",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "generating outputs helping in decision making process for urban planning, management of natural resources",
+      "5"
+     ],
+     [
+      ", natural hazard assessment and management, environmental management and many more. Recently, GIS has been used for emergency planning, logistics and transportation related analysis, crime analysis, business and service planning, government and public services, analysis of genome sequences on DNA, etc. Internet has also been exploited to disseminate geographic information to the general public resulting into a new breed of specialised GIS generally known as Web GIS.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What does GIS integrate?",
+     "options": [
+      "Hardware, software and data",
+      "Hardware and software",
+      "Software and data",
+      "Hardware and data"
+     ],
+     "answerIndex": 0,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is NOT the component of GIS",
+     "options": [
+      "The software",
+      "Political system",
+      "Spatial data",
+      "Data management"
+     ],
+     "answerIndex": 1,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What forms the major component of GIS?",
+     "options": [
+      "Hardware",
+      "People",
+      "Data",
+      "Software"
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "How is the information generated in GIS communicated?",
+     "options": [
+      "Through USB",
+      "Through DVD",
+      "Through telephone",
+      "Through network"
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is NOT true about GIS",
+     "options": [
+      "GIS has no application",
+      "GIS has been defined based on its different aspects",
+      "A GIS helps you answer questions and solve problems by looking at your data in a way that is quickly understood and easily shared",
+      "GIS has been traditionally used as a tool for generating outputs helping in decision making process for urban planning, management of natural resources, natural hazard assessment and management, environmental management and many more"
+     ],
+     "answerIndex": 0,
+     "answer": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "05",
+   "title": "Remote Sensing",
+   "passage": [
+    [
+     [
+      "Remote sensing is the collection of data about an object from a distance.",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Scientists use the technique of remote sensing to",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "monitor or measure phenomena found in the Earth’s lithosphere, biosphere, hydrosphere, and atmosphere.",
+      "2"
+     ],
+     [
+      " Humans and many other types of animals accomplish this task with aid of eyes or by the sense of smell or hearing. Remote sensing is usually done with the help of mechanical device known as remote sensor. This device has greatly improved ability to receive and record information about an object without having any physical contact with them. ",
+      null
+     ],
+     [
+      "Often, these sensors are positioned away from",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "the object of interest by using helicopters, planes, and satellites.",
+      "3"
+     ],
+     [
+      " Most remote sensing devices record information about an object by measuring an object’s transmission of electromagnetic energy from reflecting and radiating surfaces.",
+      null
+     ]
+    ],
+    [
+     [
+      "Remote sensing sensors record different amount of radiation that is reflected or emitted from different earth surface features and reproduce it in form of an image. Remote sensing provides synoptic view of the earth surface by virtue of recording interactions of Earth surface features with electromagnetic radiation. These interactions are recorded in remote sensing images in the form of some numerical information. When the remote sensing data is generated employing Sun’s energy it is known as passive remote sensing. In the other type i.e. active remote sensing, remote sensors, such as radars, send radiation themselves and collect the signal returned back to them from Earth surface features. Based on the factors, such as portion of the electromagnetic spectrum used and the number of bands, sensors are generally categorised into optical and microwave:",
+      null
+     ]
+    ],
+    [
+     [
+      "• Optical sensors: These operate in the region between 0.3 and 15 μm of the electromagnetic spectrum.",
+      "4"
+     ]
+    ],
+    [
+     [
+      "• Microwave sensors: These operate in the microwave region of the electromagnetic spectrum (EMS).",
+      "5"
+     ],
+     [
+      " Optical remote sensing is further classified as panchromatic RS, multispectral RS, superspectral RS, hyperspectral RS and thermal RS. We will discuss about them in the next unit.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is remote sensing?",
+     "options": [
+      "The collection of data about a star",
+      "The collection of data about an object from a very short distance",
+      "The collection of data about an object from a distance",
+      "The collection of data about an object from everywhere"
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What do scientists use technique of remote sensing to?",
+     "options": [
+      "Construct topographic and other types of reference maps of the natural and human-made features found on the Earth’s surface.",
+      "Provide location-aware information based on the user’s current position.",
+      "Represent and process applicable information through the development of hardware and software.",
+      "Monitor or measure phenomena found in the Earth’s lithosphere, biosphere, hydrosphere, and atmosphere."
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is NOT true about remote sensors?",
+     "options": [
+      "These sensors are positioned near the object of interest",
+      "These sensors are positioned away from the object of interest",
+      "Remote sensors are mechanical devices",
+      "Remote sensing sensors record different amount of radiation that is reflected or emitted from different earth surface features and reproduce it in form of an image."
+     ],
+     "answerIndex": 0,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "Which region do optical sensors operate?",
+     "options": [
+      "Between 0.3 and 20 μm of the electromagnetic spectrum.",
+      "Between 0.3 and 15 μm of the electromagnetic spectrum.",
+      "Between 0.3 and 10 μm of the electromagnetic spectrum.",
+      "Between 0.1 and 15 μm of the electromagnetic spectrum."
+     ],
+     "answerIndex": 1,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "Which region do microwave sensors operate?",
+     "options": [
+      "In the infrared region of the electromagnetic spectrum",
+      "In the visible light region of the electromagnetic spectrum",
+      "In the microwave region of the electromagnetic spectrum",
+      "In the UV light region of the electromagnetic spectrum"
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "06",
+   "title": "Web mapping",
+   "passage": [
+    [
+     [
+      "For Web mapping, the server provides maps and images through a browser (e.g., a map-based browser), which are accessed",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "by the client for data display, data query, and mapping.",
+      "1"
+     ],
+     [
+      " In 1996, MapQuest offered the first online mapping services, including address matching and travel planning with the map output. ",
+      null
+     ],
+     [
+      "Other mapping services were quickly set up by the USGS in 1997",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "and the U.S. Census Bureau in 2001.",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Then in 2004, NOAA introduced World Wind, a free, open-source program",
+      "3"
+     ],
+     [
+      " that allows users to overlay satellite imagery, aerial photographs, topographic maps, and GIS data on 3-D models of the Earth.",
+      null
+     ]
+    ],
+    [
+     [
+      "Although Web mapping had become common by the early 2000s, ",
+      null
+     ],
+     [
+      "it was not until 2005, when Google introduced Google",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Maps and Google Earth, that Web mapping became popular with the general public.",
+      "4"
+     ],
+     [
+      " Google Maps lets users search for an address or a business and get travel directions to the location. Google Earth displays the 3-D maps of the Earth’s surface, as the user zooms in from space down to street level (Butler 2006). Google has continued to add new features, such as street views, 3D buildings, and Google Trips, to Google Maps and Google Earth since 2005. Google has also purchased Skybox Imaging (renamed Terra Bella in 2016) to have its own up-to-date imagery. ",
+      null
+     ],
+     [
+      "The success of Google Maps has led to comparable",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "services from other companies including Bing Maps (formerly Microsoft Virtual Earth), Yahoo! Maps, Apple Maps, and",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "HERE",
+      "5"
+     ],
+     [
+      " (co-owned by Audi, BMW, and Daimler).",
+      null
+     ]
+    ],
+    [
+     [
+      "The popularity of Web mapping has broken down the barriers to the public use of geospatial data and technologies, which in turn has led to other developments such as mashup mapping, collaborative Web mapping, volunteered geographic information, and geosocial data exploration, as briefly described in the following subsections.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "For Web mapping, how does the server provide maps and images?",
+     "options": [
+      "Through non-spatial query",
+      "Through a dedicated application",
+      "Through a desktop application",
+      "Through a browser"
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "When were other mapping services set up by the U.S. Census Bureau?",
+     "options": [
+      "2001",
+      "1996",
+      "1997",
+      "2004"
+     ],
+     "answerIndex": 0,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "What is NOT true about World Wind?",
+     "options": [
+      "An open-source program",
+      "A commercial program",
+      "Allows users to overlay satellite imagery, aerial photographs, topographic maps, and GIS data on 3-D models of the Earth",
+      "Was introduced by NOAA"
+     ],
+     "answerIndex": 1,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "When did Web mapping become popular with the general public?",
+     "options": [
+      "2003",
+      "2002",
+      "2005",
+      "2004"
+     ],
+     "answerIndex": 2,
+     "answer": "",
+     "note": ""
+    },
+    {
+     "prompt": "Which map service is NOT mentioned in the passage?",
+     "options": [
+      "Apple Maps",
+      "Bing Maps",
+      "Yahoo! Maps",
+      "OpenStreetMaps"
+     ],
+     "answerIndex": 3,
+     "answer": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "07",
+   "title": "HIERARCHY OF REFERENCE SYSTEMS?",
+   "passage": [
+    [
+     [
+      "When talking about reference systems it is useful to distinguish between the three concepts coordinate system, reference system and reference frame. ",
+      null
+     ],
+     [
+      "Coordinate systems are the central mathematical element of any geodetic reference system.",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "The",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "choice of a coordinate system in three dimensions requires the definition of its origin (three elements), the orientation of the",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "axes (three elements), and the scale.",
+      "2"
+     ],
+     [
+      " It is convenient and common practice to choose orthonormal base vectors and the same scale along all three axes.",
+      null
+     ]
+    ],
+    [
+     [
+      "A reference system consists of the adopted coordinate system and, in addition, of a set of constants, models and parameters,",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "that are required in order to achieve a certain degree of generality or idealisation.",
+      "3"
+     ],
+     [
+      " This additional set could be necessary, for example, in order to deal with tectonic plate motion, tides and the earth's response to tides, it could define the constants of a reference ellipsoid or the parameters of a reference gravity field. ",
+      null
+     ],
+     [
+      "Since positioning and navigation are global activities,",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nowadays, it is important that the same set definitions is used everywhere. Thus, internationally adopted conventions are",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "necessary.",
+      "4"
+     ],
+     [
+      " The International Earth Rotation Service (IERS), a joint service of the International Association of Geodesy (IAG) and of the International Astronomical Union (IAU) prepares the definition of socalled conventional reference systems and of their implemention, see e.g. (MCCARTHY, 1996). The conventional international celestial reference system (ICRS) is adopted by IAG and IAU, the conventional terrestrial reference system (CTRS) by IAG done.",
+      null
+     ]
+    ],
+    [
+     [
+      "Finally, a reference frame contains all elements required for the materialization of a reference system in real world. In the case of space fixed or celestial frames it is essentially an adopted catalogue of celestial objects such as stars or quasars, in the case of a terrestrial frame it is the catalogue of coordinates of terrestrial points (stations, observatories) as well as of their velocities. ",
+      null
+     ],
+     [
+      "The catalogues are chosen to be consistent with the conventions of the corresponding reference system.",
+      "5"
+     ],
+     [
+      " As already said, it makes sense to introduce a hierarchy of three levels of reference systems: space fixed systems, earth fixed systems and local or horizontal systems.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is definition of Coordinate systems?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Coordinate systems are the central mathematical element of any geodetic reference system",
+     "note": ""
+    },
+    {
+     "prompt": "What are needed when choosing a coordinate system in three dimensions?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The definition of its origin (three elements), the orientation of the axes (three elements), and the scale.",
+     "note": ""
+    },
+    {
+     "prompt": "What does the word “that” in the second paragraph refer to?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "A set of constants, models and parameters",
+     "note": ""
+    },
+    {
+     "prompt": "Why are internationally adopted conventions neccessary?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Because the same set definitions is used everywhere",
+     "note": ""
+    },
+    {
+     "prompt": "How are the catalogues chosen?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The catalogues are chosen to be consistent with the conventions of the corresponding reference system",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "08",
+   "title": "SPACE-FIXED REFERENCE SYSTEMS",
+   "passage": [
+    [
+     [
+      "(or celestial reference systems -CRS)",
+      null
+     ]
+    ],
+    [
+     [
+      "They are an approximation of an inertial system.",
+      "1"
+     ],
+     [
+      " Their purpose is twofold. Celestial objects such as stars or quasars take a fixed position on the celestial sphere. After correction for proper motion their direction can be expressed by two (fixed) coordinates (kinematic part of a CRS).",
+      null
+     ]
+    ],
+    [
+     [
+      "Definition of the coordinate system: As origin either the barycentre of the solar system is chosen or the mass centre of",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "the earth.",
+      "3"
+     ],
+     [
+      " For our further discussion we only consider the geocentric definition. This choice implies that the coordinate triad is accelerated. Its acceleration is mainly caused by the gravitational attraction of sun and moon on the earth. The system is not truely inertial. The base vectors are denoted here ei=1, i = 1,2,3 (\"i \" for inertial) with ei=1 and ei=2 defining the {x, y}-plane and ei=3 the z-axis. ",
+      null
+     ],
+     [
+      "The {x, y}-plane of a CRS could either be chosen to coincide with the",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "plane of the ecliptic, i.e. the orbit plane of the earth about the sun, or with the equator plane of the earth.",
+      "2"
+     ],
+     [
+      " Here the latter definition is adopted. The x-axis, i.e. base vector of ei=1, points in the direction of the vernal equinox. It is the line of intersection between ecliptic and equator plane.",
+      null
+     ]
+    ],
+    [
+     [
+      "The z-axis, base vector ei=3, points into the direction of the mean rotation axis of the earth.",
+      "5"
+     ],
+     [
+      " The y-axis completes a right-handed system. In ei the direction to any object/event is expressed by the two angles right ascension α (angle in the equator plane counted from ei=1) and declination δ (elevation angle counted from the equator plane).",
+      null
+     ]
+    ],
+    [
+     [
+      "In the past the realization of a CRS has been conducted solely by astronomical methods. ",
+      null
+     ],
+     [
+      "In recent years very long",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "baseline interferometry (VLBI) and the ESA satellite HIPPARCOS provided a completely new set of catalogue",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "information, unprecedented in terms of the number of objects, their position accuracy and internal consistency.",
+      "4"
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is the brief description of celestial reference systems?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "An approximation of inertial system",
+     "note": ""
+    },
+    {
+     "prompt": "How many ways are there to choose the {x, y}-plane of a CRS?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Three",
+     "note": "Bài chỉ nêu 2 cách (mặt phẳng hoàng đạo hoặc xích đạo) nhưng đáp án gốc ghi “Three”. Nên hỏi lại thầy/cô; nếu đề giữ nguyên thì theo file gốc."
+    },
+    {
+     "prompt": "Where is the CRS located?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "At the barycentre of the solar system or the mass centre of the earth",
+     "note": ""
+    },
+    {
+     "prompt": "What is the main purpose of VLBI?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "It provides set of catalogue information for realization of CRS",
+     "note": ""
+    },
+    {
+     "prompt": "Where does the third base vector direct to?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The direction of the mean rotation axis of the earth",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "09",
+   "title": "EARTH-FIXED REFERENCE SYSTEMS",
+   "passage": [
+    [
+     [
+      "(or terrestrial reference systems (TRS))",
+      null
+     ]
+    ],
+    [
+     [
+      "They serve the description of the position of points on the earth's surface or, in the case of navigation, that of the",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "motion of a vehicle on the earth's surface or close to it.",
+      "1"
+     ]
+    ],
+    [
+     [
+      "On the other hand it implies that such a system can provide a framework for globalgeophysical monitoning and",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "consequently play a prominent role in earth system studies.",
+      "2"
+     ]
+    ],
+    [
+     [
+      "Definition of the coordinate system: The origin of the coordinate system is the geocentre. The geocentre is thereby defined as the centre of mass of the earth including oceans and atmosphere. The base vectors are denoted ee, e = 1,2,3 (\"e\" for earth-fixed). Again, the base vectorsee=1 and ee=2 define the {x, y}-plane, ee=3 defines the z-axis. The {x, y}-plane coincides with a conventional equatorial plane of the earth. The base vector ee=1 lies by definition in the Greenwich meridian plane. ",
+      null
+     ],
+     [
+      "The base vector ee=3 corresponds tothe mean position during 1900 to 1905 of the rotation",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "axis of the earth. ",
+      "3"
+     ],
+     [
+      "This terrestrialpole is denoted conventional terrestrial pole (CTP)",
+      "3,5"
+     ],
+     [
+      " or IERS reference pole (IRP).",
+      "5"
+     ],
+     [
+      " Finally, ee=2 completes the right-handed system. Its evolution in time will not change its orientation relative to the crust, i.e. it will have no residual global rotation withrespect to the crust, (MCCARTHY, 1996). The coordinate triad ee is accompanied by a mean earth ellipsoid withsemi-major axis a = 6 378 137.0 m andflattening f = 1 / 298.257 222 101.",
+      null
+     ]
+    ],
+    [
+     [
+      "It allows an easy conversion of cartesian into geographical coordinates. The realization of the International Terrestrial Reference System (ITRS) is denoted International Terrestrial Reference Frame (ITRF). It consists of an adopted global set of cartesian station coordinates and velocities. ",
+      null
+     ],
+     [
+      "Almost annually a new ITRF isproduced",
+      "4"
+     ],
+     [
+      ", based upon newest observations and identified as ITRF.yy, where thenumbers (yy) following the designation ITRF specify the last year whose data were used for the realization of the frame. Currently the 2000 version, i.e. ITRF.00 is inpreparation.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is the main purppose of TRS?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "It gives position of points on Earth",
+     "note": ""
+    },
+    {
+     "prompt": "Why does TRS play an important role in the studies about earth system?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Centre of mass of Earth including oceans and atmosphere",
+     "note": "Đáp án gốc hơi lệch câu hỏi; ý trong bài là “provides a framework for global geophysical monitoring”. Nên nhớ cả hai ý."
+    },
+    {
+     "prompt": "What is the conventional terrestrial pole?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The mean position of the rotation axis of the earthduring 1900 to 1905.",
+     "note": ""
+    },
+    {
+     "prompt": "How often is ITRF generated?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Anually",
+     "note": ""
+    },
+    {
+     "prompt": "Where does the base vector ee=3 direct?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "CTP",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "title": "PROJECTED COORDINATE SYSTEMS",
+   "passage": [
+    [
+     [
+      "A projected coordinate system is defined on a flat, twodimensional surface.",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Unlike a geographic coordinate system, a",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "projected coordinate system has constant lengths, angles, and areas across the two dimensions.",
+      "5"
+     ],
+     [
+      " A projected coordinate system is always based on a geographic coordinate system that is based on a sphere or spheroid.",
+      null
+     ]
+    ],
+    [
+     [
+      "In a projected coordinate system, locations are identified by x,y coordinates on a grid, with the origin at the center of the grid. ",
+      null
+     ],
+     [
+      "Each position has two values that reference it to that central location.",
+      "2"
+     ],
+     [
+      " One specifies its horizontal position and the other its vertical position. The two values are called the x-coordinate and y-coordinate. Using thisnotation, the coordinates at the origin are x = 0 and y = 0.",
+      null
+     ]
+    ],
+    [
+     [
+      "On a gridded network of equally spaced horizontal and vertical lines, the horizontal line in the center is called the x-axis and the central vertical line is called the y-axis. Units are consistent and equally spaced across the full range of x and y. Horizontal lines above the origin and vertical lines to the right of the origin have positive values; those below or to the left have negative values. The four quadrants represent the four possible combinations of positive and negative x- and ycoordinates.",
+      null
+     ]
+    ],
+    [
+     [
+      "A spheroid can’t be flattened to a plane any easier than a piece of orange peel can be flattened - it will rip.",
+      null
+     ]
+    ],
+    [
+     [
+      "Representing the earth’s surface in two dimensions causes distortion in the shape, area, distance, or direction of the",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "data.",
+      "4"
+     ]
+    ],
+    [
+     [
+      "A map projection uses mathematical formulas to relate spherical coordinates on the globe to flat, planar coordinates.",
+      "3"
+     ]
+    ],
+    [
+     [
+      "Different projections cause different types of distortions. Some projections are designed to minimize the distortion of one or two of the data’s characteristics. A projection could maintain the area of a feature but alter its shape.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "Where is the projected coordinate system drawn?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "On a flat, twodimensional surface",
+     "note": ""
+    },
+    {
+     "prompt": "How is a location described on the projected coordinate system?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "By two values",
+     "note": ""
+    },
+    {
+     "prompt": "What is a map projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The mathematical conversion from spheroid to flat plane",
+     "note": ""
+    },
+    {
+     "prompt": "What types of errors on map projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Shape, area, distance, or direction",
+     "note": ""
+    },
+    {
+     "prompt": "What is the main difference between projected coordinate system and geographic coordinate system?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "It has constant lengths, angles, and areas across the two dimensions",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "no": "01",
+   "title": "Geoinformatics and Geomatics",
+   "passage": [
+    [
+     [
+      "The term geoinformatics consists of two words, geo (Earth) and informatics (the study of information processing).",
+      "1"
+     ],
+     [
+      " Hence, geoinformatics can be understood as the union of Earth sciences and Informatics. ",
+      null
+     ],
+     [
+      "We can say that",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Geoinformatics broadly deals with the use of information technology for collection, analysis, storage, retrieval,",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "representation and dissemination of information about the Earth.",
+      "2"
+     ]
+    ],
+    [
+     [
+      "The term ‘geoinformatics’ is believed to have come in existence just few decades back as a result of the integration of",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "three disciplines, namely photogrammetry, remote sensing and geographic information systems.",
+      "3"
+     ]
+    ],
+    [
+     [
+      "There is another term i.e. ‘geomatics’, which was first used in Canada at Laval University in the early 1980s to describe",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "the above mentioned disciplines realising the concept that increasing potential of computing which was revolutionising",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "surveys and representation sciences.",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "According to the Department of Geomatics Engineering, University of Calgary,",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "“Geomatics Engineering is a modern discipline, which integrates acquisition, modelling, analysis, and management of",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "spatially referenced data, i.e. data identified according to their locations”.",
+      "5"
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "How many words does the term ‘geoinformatics’ consist?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Two",
+     "note": ""
+    },
+    {
+     "prompt": "What does Geoinformatics broadly deal with?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The use of information technology for collection, analysis, storage, retrieval, representation and dissemination of information about the Earth.",
+     "note": ""
+    },
+    {
+     "prompt": "What disciplines is the term ‘geoinformatics’ believed to have come in existence just few decades back as a result of the integration of?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Photogrammetry, remote sensing and geographic information systems",
+     "note": ""
+    },
+    {
+     "prompt": "When was the term “geomatics” first used in Canada?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "In the early 1980s",
+     "note": ""
+    },
+    {
+     "prompt": "What is Geomatics Engineering according to the Department of Geomatics Engineering, University of Calgary?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Geomatics Engineering is a modern discipline, which integrates acquisition, modelling, analysis, and management of spatially referenced data",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "02",
+   "title": "Origin of the term Geomatics",
+   "passage": [
+    [
+     [
+      "Geomatics Industry Association of Canada (GIAC) defines geomatics “as a technology and service sector focusing on the acquisition, storage, analysis, dissemination and management of geographically referenced information for improved decision-making”.",
+      null
+     ]
+    ],
+    [
+     [
+      "The word Geomatics is derived from the French word Géomatique, which was coined by Dubuisson, a French",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Photogrammetrist.",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "The term Geomatics is more commonly used in North America whereas Geoinformatics seems to",
+      "2,3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "be more popular in Europe such as in Netherlands where there is a Geoinformatics Department at the famous ITC",
+      "2,3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "(International Institute for Aerospace Survey and Earth Sciences).",
+      "2,3"
+     ]
+    ],
+    [
+     [
+      "Michalak (2000), considers the term ‘geomatics’ to be interchangeable with ‘geoinformatics’.",
+      "4"
+     ],
+     [
+      " However, some people are of the opinion that though both geomatics and geoinformatics include and rely heavily upon the theory and practical implications of geodesy. There is a difference in the meanings that the terms geomatics and geoinformatics convey.",
+      null
+     ]
+    ],
+    [
+     [
+      "According to Jachimski (2001), ‘geoinformatics’ is “...the science of the gathering, processing and dissemination of",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "information which is spatially defined within the Earth’s system”.",
+      "5"
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is the word Geomatics derived from?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The Frence word Ge’omatique",
+     "note": ""
+    },
+    {
+     "prompt": "Where is the term Geomatics more commonly used?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "North America",
+     "note": ""
+    },
+    {
+     "prompt": "Where is the term Geoinformatics seems to be more popular?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Europe",
+     "note": ""
+    },
+    {
+     "prompt": "Which term does Michalak consider to be interchangeable with ‘geoinformatics’?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Geomatics",
+     "note": ""
+    },
+    {
+     "prompt": "Who defined that ‘geoinformatics’ is “...the science of the gathering, processing and dissemination of information which is spatially defined within the Earth’s system?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Jachimski",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "04",
+   "title": "Datum accuracy",
+   "passage": [
+    [
+     [
+      "(NAD27 / NAD83)",
+      null
+     ]
+    ],
+    [
+     [
+      "A spatial reference system requires a datum.",
+      "1"
+     ],
+     [
+      " Datum accuracy is therefore an important topic in mapping. NAD27 was based on surveys of approximately 26,000 stations, with latitude and longitude coordinates collected at each station. ",
+      null
+     ],
+     [
+      "To improve the accuracy of NAD27, NAD83 used a total of 250,000 stations by combining those stations from",
+      "2,3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "NAD27 and additional positions measured from Doppler satellite data.",
+      "2,3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "The subsequent updates of NAD83 have relied",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "on GPS technology to identify locations on the Earth’s surface and incorporate them into NAD83.",
+      "4"
+     ]
+    ],
+    [
+     [
+      "Each new datum represents an improved accuracy in locating points on the geographic coordinate system. This improved accuracy is important in marking land parcel boundaries, constructing roads and pipelines, and many other tasks. For many GIS users, however, datum shift is probably more important than datum accuracy. ",
+      null
+     ],
+     [
+      "This is because a GIS project",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tends to involves layers from different sources, which may be based on different datums.",
+      "5"
+     ],
+     [
+      " Unless a datum or geographic transformation is made, these layers will not register correctly.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What does a spatial reference system require?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "A datum",
+     "note": ""
+    },
+    {
+     "prompt": "What is the purpose of NAD83?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "To improve the accuracy of NAD27",
+     "note": ""
+    },
+    {
+     "prompt": "How many stations did NAD83 use to improve the accuracy of NAD27?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "250,000 stations",
+     "note": ""
+    },
+    {
+     "prompt": "What have the subsequent updates of NAD83 relied on to identify locations on the Earth’s surface and incorporate them into NAD83?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "GPS technology",
+     "note": ""
+    },
+    {
+     "prompt": "Why is datum shift probably more important than datum accuracy?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Because a GIS project tends to involves layers from different sources, which may be based on different datums.",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "05",
+   "title": "Map scale and spatial scale",
+   "passage": [
+    [
+     [
+      "Map scale is the ratio of the map distance to the corresponding ground distance.",
+      "1"
+     ],
+     [
+      " This definition applies to different measurement units. ",
+      null
+     ],
+     [
+      "A 1:24,000 scale map can mean that a map distance of 1 centimeter represents 24,000 centimeters",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "(240 meters) on the ground.",
+      "2"
+     ],
+     [
+      " A 1:24,000 scale map can also mean that a map distance of 1 inch represents 24,000 inches (2000 feet) on the ground. ",
+      null
+     ],
+     [
+      "Regardless of its measurement unit, 1:24,000 is a larger map scale than 1:100,000 and the",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "same spatial feature (e.g., a town) appears larger on a 1:24,000 scale map than on a 1:100,000 scale map.",
+      "3"
+     ],
+     [
+      " Some cartographers consider maps with a scale of 1:24,000 or larger to be largescale maps.",
+      null
+     ]
+    ],
+    [
+     [
+      "Map scale should not be confused with spatial scale, a term commonly used in natural resource management. ",
+      null
+     ],
+     [
+      "Spatial",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "scale refers to the size of area or extent.",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Unlike map scale, spatial scale is not rigidly defined.",
+      "5"
+     ],
+     [
+      " A large spatial scale simply means that it covers a larger area than a small spatial scale. A large spatial scale to an ecologist is, therefore, a small map scale to a cartographer.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is the ratio of the map distance to the corresponding ground distance?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Map scale",
+     "note": ""
+    },
+    {
+     "prompt": "How many centimeters does a map distance of 1 centimeter represent on a 1:24,000 scale map?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "24,000 centimeters",
+     "note": ""
+    },
+    {
+     "prompt": "How does the same spatial feature appear on a 1:24,000 scale map in comparison with it on a 1:100,000 scale map?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Larger",
+     "note": ""
+    },
+    {
+     "prompt": "What does spatial scale refer to?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The size of area or extent",
+     "note": ""
+    },
+    {
+     "prompt": "How is spatial scale different from map scale?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Spatial scale is not rigidly defined",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "06",
+   "title": "Elements of the raster data model",
+   "passage": [
+    [
+     [
+      "A raster is also called a grid or an image in GIS.",
+      "1"
+     ],
+     [
+      " Raster is adopted in this chapter. A raster represents a continuous surface, but for data storage and analysis, a raster is divided into rows, columns, and cells. ",
+      null
+     ],
+     [
+      "Cells are also called pixels",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "with images.",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "The origin of rows and columns is typically at the upper-left corner of the raster.",
+      "3"
+     ],
+     [
+      " Rows function as y-coordinates and columns as x-coordinates. Each cell in the raster is explicitly defined by its row and column position.",
+      null
+     ]
+    ],
+    [
+     [
+      "Raster data represent points with single cells, lines with sequences of neighboring cells, and polygons with collections",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "of contiguous cells.",
+      "4"
+     ],
+     [
+      " Although the raster data model lacks the vector model’s precision in representing the location and boundry of spatial features, it has the distinct advantage of having fixed cell locations (Tomlin 1990). ",
+      null
+     ],
+     [
+      "In computing",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "algorithms, a raster can be treated as a matrix with rows and columns, and its cell values can be stored in a",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "twodimensional array and handled as an arrayed variable in code.",
+      "5"
+     ],
+     [
+      " Raster data are therefore much easier to manipulate, aggregate, and analyze than vector data.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is a raster also called?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "A grid or an image",
+     "note": ""
+    },
+    {
+     "prompt": "What are cells also called?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Pixels",
+     "note": ""
+    },
+    {
+     "prompt": "Where is typically the origin of rows and columns?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "At the upper-left corner of the raster",
+     "note": ""
+    },
+    {
+     "prompt": "What does raster data represent point with?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Single cells",
+     "note": ""
+    },
+    {
+     "prompt": "In computing algorithms, what can a raster be treated as?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "A matrix",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "07",
+   "title": "Projection types",
+   "passage": [
+    [
+     [
+      "Because maps are flat, some of the simplest projections are made onto geometric shapes that can be flattened without stretching their surfaces. ",
+      null
+     ],
+     [
+      "These are called developable surfaces.",
+      "2"
+     ],
+     [
+      " Some common examples are cones, cylinders, and planes. ",
+      null
+     ],
+     [
+      "A map projection systematically projects locations from the surface of a spheroid to representative positions on",
+      "1,3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a flat surface using mathematical algorithms.",
+      "1,3"
+     ]
+    ],
+    [
+     [
+      "The first step in projecting from one surface to another is creating one or more points of contact. ",
+      null
+     ],
+     [
+      "Each contact is called",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a point (or line) of tangency.",
+      "4"
+     ],
+     [
+      " As illustrated in the section about ‘Planar projections’ below, a planar projection is tangential to the globe at one point.",
+      null
+     ]
+    ],
+    [
+     [
+      "Tangential cones and cylinders touch the globe along a line. ",
+      null
+     ],
+     [
+      "If the projection surface intersects the globe instead of",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "merely touching its surface, the resulting projection is a secant rather than a tangent case.",
+      "5"
+     ],
+     [
+      " Whether the contact is tangent or secant, the contact points or lines are significant because they define locations of zero distortion. Lines of true scale are often referred to as standard lines. In general, distortion increases with the distance from the point of contact.",
+      null
+     ]
+    ],
+    [
+     [
+      "Many common map projections are classified according to the projection surface used: conic, cylindrical, or planar.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "What is type of map surface ?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Flat",
+     "note": ""
+    },
+    {
+     "prompt": "What is the name of geometric shapes that can be flattened without stretching their surfaces?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Developable surfaces.",
+     "note": ""
+    },
+    {
+     "prompt": "What tool does map projection use to project a spheroid to a flat surface?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Mathematical algorithms.",
+     "note": ""
+    },
+    {
+     "prompt": "What is the type of map projection that touches a spheroid?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Tangent",
+     "note": ""
+    },
+    {
+     "prompt": "What is the type of map projection that intersect a spheroid?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Secant",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "08",
+   "title": "Conic projections",
+   "passage": [
+    [
+     [
+      "The most simple conic projection is tangent to the globe along a line of latitude. This line is called the standard parallel. ",
+      null
+     ],
+     [
+      "The meridians are projected onto the conical surface",
+      "1,3"
+     ],
+     [
+      ", meeting at the apex, or point, of the cone.",
+      "3"
+     ]
+    ],
+    [
+     [
+      "Parallel lines of latitude are projected onto the cone as rings.",
+      "2"
+     ],
+     [
+      " The cone is then cut along any meridian to produce the final conic projection, which has straight converging lines for meridians and concentric circular arcs for parallels. ",
+      null
+     ],
+     [
+      "The",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "meridian opposite the cut line becomes the central meridian.",
+      "4"
+     ]
+    ],
+    [
+     [
+      "In general, the further you get from the standard parallel, the more distortion increases.",
+      "5"
+     ],
+     [
+      " Thus, cutting off the top of the cone produces a more accurate projection. You can accomplish this by not using the polar region of the projected data. Conic projections are used for mid-latitude zones that have an east–west orientation.",
+      null
+     ]
+    ],
+    [
+     [
+      "Somewhat more complex conic projections contact the global surface at two locations. These projections are called secant projections and are defined by two standard parallels. It is also possible to define a secant projection by one standard parallel and a scale factor. The distortion pattern for secant projections is different between the standard parallels than beyond them. Generally, a secant projection has less overall distortion than a tangent projection. On still more complex conic projections, the axis of the cone does not line up with the polar axis of the globe. These types of projections are called oblique.",
+      null
+     ]
+    ],
+    [
+     [
+      "The representation of geographic features depends on the spacing of the parallels. When equally spaced, the projection is equidistant north–south but neither conformal nor equal area. An example of this type of projection is the Equidistant Conic projection. For small areas, the overall distortion is minimal. On the Lambert Conic Conformal projection, the central parallels are spaced more closely than the parallels near the border, and small geographic shapes are maintained for both small scale and large-scale maps.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "Where does the conic projection map spheroid to?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Conic surface",
+     "note": ""
+    },
+    {
+     "prompt": "How are the latitude lines drawn on the map?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "As rings",
+     "note": ""
+    },
+    {
+     "prompt": "Where do the meridian lines meet?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "At the apex, or point, of the cone.",
+     "note": ""
+    },
+    {
+     "prompt": "What is the name of the meridian opposite the cut?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Central meridian.",
+     "note": ""
+    },
+    {
+     "prompt": "How does the distortion change when you get further from standard parallel?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "More distortion",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "09",
+   "title": "Cylindric projections",
+   "passage": [
+    [
+     [
+      "Like conic projections, cylindrical projections can also have tangent or secant cases. ",
+      null
+     ],
+     [
+      "The Mercator projection is one of",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "the most common cylindrical projections, and the equator is usually its line of tangency.",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Meridians are geometrically",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "projected onto the cylindrical surface, and parallels are mathematically projected. This produces graticular angles of 90",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "degrees.",
+      "2"
+     ],
+     [
+      " The cylinder is cut along any meridian to produce the final cylindrical projection. ",
+      null
+     ],
+     [
+      "The meridians are equally",
+      "4,5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "spaced, while the spacing between parallel lines of latitude increases toward the poles.",
+      "4,5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "This projection is conformal and",
+      "3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "displays true direction along straight lines.",
+      "3"
+     ],
+     [
+      " On a Mercator projection, rhumb lines, lines of constant bearing, are straight lines, but most great circles are not.",
+      null
+     ]
+    ],
+    [
+     [
+      "For more complex cylindrical projections the cylinder is rotated, thus changing the tangent or secant lines.",
+      null
+     ]
+    ],
+    [
+     [
+      "Transverse cylindrical projections such as the Transverse Mercator use a meridian as the tangential contact or lines parallel to meridians as lines of secancy. The standard lines then run north–south, along which the scale is true.",
+      null
+     ]
+    ],
+    [
+     [
+      "Oblique cylinders are rotated around a great circle line located anywhere between the equator and the meridians. In these more complex projections, most meridians and lines of latitude are no longer straight.",
+      null
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "Where does the Mercator projection touch spheroid?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The equator",
+     "note": ""
+    },
+    {
+     "prompt": "How do the Meridians display on Mercator projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Parallel.",
+     "note": "Đáp án gốc “Parallel” (trên Mercator các kinh tuyến là những đường song song, cách đều nhau)."
+    },
+    {
+     "prompt": "What is the main characteristic of cylindrical projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "It is conformal and displays true direction along straight lines.",
+     "note": ""
+    },
+    {
+     "prompt": "How do the meridians arrange in Mercator projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "equally",
+     "note": ""
+    },
+    {
+     "prompt": "How do the parallelss arrange in Mercator projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Increases toward the poles",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "title": "Planar projections",
+   "passage": [
+    [
+     [
+      "Planar projections project map data onto a flat surface touching the globe.",
+      "1"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "A planar projection is also known as an",
+      "2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "azimuthal projection or a zenithal projection.",
+      "2"
+     ],
+     [
+      " This type of projection is usually tangent to the globe at one point but may be secant, also. ",
+      null
+     ],
+     [
+      "The point of contact may be the North Pole, the South Pole, a point on the equator, or any point in",
+      "4"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "between.",
+      "4"
+     ],
+     [
+      " This point specifies the aspect and is the focus of the projection. The focus is identified by a central longitude and a central latitude. Possible aspects are polar, equatorial, and oblique.",
+      null
+     ]
+    ],
+    [
+     [
+      "Directions from the focus are accurate. Great circles passing through the focus are represented by straight lines; thus the shortest distance from the center to any other point on the map is a straight line. Patterns of area and shape distortion are circular about the focus. For this reason, azimuthal projections accommodate circular regions better than rectangular regions. ",
+      null
+     ],
+     [
+      "Planar projections are used most often to map polar regions.",
+      "3"
+     ],
+     [
+      " Some planar projections view surface data from a specific point in space. The point of view determines how the spherical data is projected onto the flat surface. The perspective from which all locations are viewed varies between the different azimuthal projections. ",
+      null
+     ],
+     [
+      "The perspective",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "point may be the center of the earth, a surface point directly opposite from the focus, or a point external to the globe, as if",
+      "5"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "seen from a satellite or another planet.",
+      "5"
+     ]
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "Where does a planar projection draw map featrues?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Onto a flat surface touching the globe.",
+     "note": ""
+    },
+    {
+     "prompt": "What is the alternative name of a planar projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "An azimuthal projection or a zenithal projection.",
+     "note": ""
+    },
+    {
+     "prompt": "Which regions are planar projections often used for?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "Polar regions.",
+     "note": ""
+    },
+    {
+     "prompt": "Where does the tangent point in Planar projections?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "The North Pole, the South Pole, a point on the equator, or any point in between.",
+     "note": ""
+    },
+    {
+     "prompt": "Where is the projecting point in planar projection?",
+     "options": [],
+     "answerIndex": null,
+     "answer": "It may be the center of the earth, a surface point directly opposite from the focus, or a point external to the globe.",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "no": "01",
+   "rows": [
+    {
+     "en": "Geoinformatics can be defined as the science and technology that deals with the geoinformation, its acquisition, creation, storage, processing, presentation and dissemination.",
+     "vi": "Địa tin học có thể được định nghĩa là khoa học và công nghệ đề cập đến thông tin địa lý, việc thu nhận, tạo, lưu trữ, xử lý, biểu diễn và phổ biến nó.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "The important role of information derives from our necessity to manage more and more numerous and complex data in every field.",
+     "vi": "Tầm quan trọng của thông tin xuất phát từ sự cần thiết của chúng để quản lý dữ liệu ngày càng nhiều dữ liệu và phức tạp phức tạp trong mọi lĩnh vực.",
+     "star": "",
+     "note": "Bản gốc có chữ lặp (“dữ liệu … phức tạp phức tạp”); đọc là “dữ liệu ngày càng nhiều và phức tạp”."
+    },
+    {
+     "en": "You will come across various aspects of the application of computer science to geoinformatics while studying about geoinformatics data acquisition, processing, product generation, data visualisation, dissemination.",
+     "vi": "Bạn sẽ bắt gặp nhiều khía cạnh khác nhau của việc ứng dụng khoa học máy tính vào địa tin học trong khi nghiên cứu về thu thập dữ liệu địa lý, xử lý, tạo sản phẩm, trực quan hóa và phổ biến dữ liệu.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Geodesy is defined as the science concerned with the study of shape and area of the Earth.",
+     "vi": "Trắc địa được định nghĩa là khoa học liên quan đến nghiên cứu về hình dạng và diện tích của Trái đất.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Gravimetry deals with the determination of Earth’s gravity and its anomalies",
+     "vi": "Trọng lực đề cập đến việc xác định trọng lực Trái đất và sự dị thường của nó.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "02",
+   "rows": [
+    {
+     "en": "Positioning astronomy determines the position of the points on the globe through the observation of stars and artificial satellites.",
+     "vi": "Định vị thiên văn xác định vị trí của các điểm trên địa cầu thông qua việc quan sát các ngôi sao và vệ tinh nhân tạo.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Cartography is generally considered to be the science and art of designing, constructing and producing maps.",
+     "vi": "Bản đồ học thường được coi là khoa học và nghệ thuật thiết kế, xây dựng và sản xuất bản đồ.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Map is a drawing of the whole or part of the surface of the Earth on a plane surface to a particular scale.",
+     "vi": "Bản đồ là bản vẽ toàn bộ hoặc một phần bề mặt Trái đất trên bề mặt phẳng theo tỷ lệ cụ thể.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "During World War I, aerial photography played an important role in gathering information about the position and movements of enemy troops.",
+     "vi": "Trong Thế chiến I, ảnh hàng không đóng vai trò quan trọng trong việc thu thập thông tin về vị trí và sự di chuyển của quân địch.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Most remote sensing devices record information about an object by measuring an object’s transmission of electromagnetic energy from reflecting and radiating surfaces.",
+     "vi": "Hầu hết các thiết bị viễn thám ghi lại thông tin về một vật thể bằng cách đo sự truyền năng lượng điện từ của một vật từ các bề mặt phản xạ và bức xạ.",
+     "star": "có trong bài đọc Dài Đề 05",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "03",
+   "rows": [
+    {
+     "en": "Remote sensing provides synoptic view of the earth surface by virtue of recording interactions of Earth surface features with electromagnetic radiation.",
+     "vi": "Viễn thám cung cấp cái nhìn khái quát về bề mặt trái đất nhờ khả năng ghi lại các tương tác của các tính năng bề mặt Trái đất với bức xạ điện từ.",
+     "star": "có trong bài đọc Dài Đề 05",
+     "note": ""
+    },
+    {
+     "en": "Geographic Information System (GIS) integrates hardware, software, and data for capturing, managing, analysing, and displaying all forms of geographically referenced information.",
+     "vi": "Hệ thống thông tin địa lý (GIS) tích hợp phần cứng, phần mềm và dữ liệu để nắm bắt, quản lý, phân tích và hiển thị tất cả các dạng thông tin được tham chiếu theo địa lý.",
+     "star": "có trong bài đọc Dài Đề 03",
+     "note": ""
+    },
+    {
+     "en": "Geoinformatics assists in planning strategies and is especially useful in cases where disastrous events demand quick decision making.",
+     "vi": "Địa tin học hỗ trợ trong việc hoạch định chiến lược và đặc biệt hữu ích trong trường hợp các thảm họa đòi hỏi phải ra quyết định nhanh chóng.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Remote sensing has been used for various applications and has contributed significantly towards planning and development.",
+     "vi": "Viễn thám được sử dụng cho các ứng dụng khác nhau và đã đóng góp đáng kể vào việc lập kế hoạch và phát triển.",
+     "star": "lặp: Đề 07 câu 2",
+     "note": ""
+    },
+    {
+     "en": "The basis of an information system is the sharing and processing of information and ideas.",
+     "vi": "Nền tảng của một hệ thống thông tin là việc chia sẻ và xử lý thông tin và các ý tưởng.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "04",
+   "rows": [
+    {
+     "en": "Components of geoinformatics include Computer science, Geodesy, Cartography, Photogrammetry, Remote Sensing, Global Positioning System and Geographical Information System.",
+     "vi": "Các thành phần của địa tin học bao gồm khoa học máy tính, trắc địa, bản đồ học, đo ảnh, viễn thám, hệ thống định vị toàn cầu và hệ thống thông tin địa lý.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "The knowledge of computer science is a pre-requisite to represent and process applicable information through the development of hardware and software.",
+     "vi": "Kiến thức về khoa học máy tính là điều kiện tiên quyết để biểu diễn và xử lý thông tin có thể áp dụng thông qua việc phát triển phần cứng và phần mềm.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Geodesy defines the shape and dimensions of the Earth through its two branches: gravimetry and positioning astronomy.",
+     "vi": "Trắc địa xác định hình dạng và kích thước của Trái đất thông qua hai nhánh của nó: trọng lực và định vị thiên văn.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "It includes almost every operation from original field work to final printing and marketing of maps.",
+     "vi": "Nó bao gồm hầu hết mọi hoạt động từ công việc thực địa ban đầu đến in ấn và đóng khung bản đồ cuối cùng.",
+     "star": "",
+     "note": "“marketing of maps” đúng nghĩa là “phát hành/tiếp thị bản đồ”; bản gốc ghi “đóng khung”."
+    },
+    {
+     "en": "Photogrammetry is concerned with making measurements about position and shape of objects with the help of photographs.",
+     "vi": "Đo ảnh liên quan đến việc thực hiện các phép đo về vị trí và hình dạng của các vật thể với sự trợ giúp của các bức ảnh.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "05",
+   "rows": [
+    {
+     "en": "Photogrammetry is useful in various fields including topographic mapping, architecture, engineering, manufacturing, quality control, police investigation, and geology.",
+     "vi": "Đo ảnh hữu ích trong các lĩnh vực khác nhau bao gồm lập bản đồ địa hình, kiến trúc, kỹ thuật, sản xuất, kiểm soát chất lượng, điều tra của cảnh sát và địa chất.",
+     "star": "lặp: Đề 06 câu 5",
+     "note": ""
+    },
+    {
+     "en": "Remote sensing is usually done with the help of mechanical device known as remote sensor.",
+     "vi": "Viễn thám thường được thực hiện với sự trợ giúp của thiết bị cơ học được gọi là cảm biến từ xa.",
+     "star": "có trong bài đọc Dài Đề 05",
+     "note": ""
+    },
+    {
+     "en": "The simplest form of remote sensing uses photographic cameras to record information from visible or near infrared wavelengths of the electromagnetic spectrum.",
+     "vi": "Dạng đơn giản nhất của viễn thám sử dụng máy ảnh để ghi lại thông tin từ các bước sóng nhìn thấy hoặc cận hồng ngoại của phổ điện từ.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "With equipment ranging from hand-held receivers to rack-mounted electronics, the signals of GPS can be used by anyone, anytime, anywhere in the world.",
+     "vi": "Với các thiết bị khác nhau, từ máy thu cầm tay đến thiết bị điện tử gắn trên giá, tín hiệu của GPS có thể được sử dụng bởi bất cứ ai, bất cứ lúc nào, bất cứ nơi nào trên thế giới.",
+     "star": "có trong bài đọc Dài Đề 01",
+     "note": ""
+    },
+    {
+     "en": "Using geoinformatics, we can study about Earth’s surface features, such as human settlement, road network, water body, forest, wildlife and demography.",
+     "vi": "Sử dụng địa tin học, chúng ta có thể nghiên cứu về các đặc điểm bề mặt Trái đất, như khu định cư của con người, mạng lưới đường bộ, vùng nước, rừng, động vật hoang dã và nhân khẩu học.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "06",
+   "rows": [
+    {
+     "en": "Geospatial data describe both the locations and characteristics of spatial features",
+     "vi": "Dữ liệu địa không gian mô tả cả vị trí và đặc điểm của các đối tượng không gian",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "A basic principle in GIS is that map layers representing different geospatial data must align spatially",
+     "vi": "Một nguyên tắc cơ bản trong GIS là các lớp bản đồ biểu thị các dữ liệu không gian địa lý khác nhau phải căn chỉnh theo không gian",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Map-based exploration includes data classification, data aggregation, and map comparison",
+     "vi": "Việc khai phá dựa trên bản đồ bao gồm phân loại dữ liệu, tổng hợp dữ liệu và so sánh bản đồ",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "A datum is a mathematical model of the Earth, which serves as the reference or base for calculating the geographic coordinates in the case of a horizontal datum and for calculating elevations in the case of a vertical datum",
+     "vi": "Datum là một mô hình toán học của Trái đất, đóng vai trò là tham chiếu hoặc cơ sở để tính toán tọa độ địa lý trong trường hợp datum ngang và để tính toán độ cao trong trường hợp datum đứng",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Photogrammetry is useful in various fields including topographic mapping, architecture, engineering, manufacturing, quality control, police investigation, and geology.",
+     "vi": "Đo ảnh hữu ích trong các lĩnh vực khác nhau bao gồm lập bản đồ địa hình, kiến trúc, kỹ thuật, sản xuất, kiểm soát chất lượng, điều tra của cảnh sát và địa chất.",
+     "star": "lặp: Đề 05 câu 1",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "07",
+   "rows": [
+    {
+     "en": "Remote sensing is the acquisition of physical data relating to an object or feature in a manner which does not involve direct contact.",
+     "vi": "Viễn thám là công nghệ thu thập dữ liệu về tính chất vật lý của đối tượng hoặc đặc trưng trên bề mặt trái đất theo cách không cần tiếp xúc trực tiếp.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Remote sensing has been used for various applications and has contributed significantly towards planning and development.",
+     "vi": "Viễn thám được sử dụng cho các ứng dụng khác nhau và đã đóng góp đáng kể vào việc lập kế hoạch và phát triển.",
+     "star": "lặp: Đề 03 câu 4",
+     "note": ""
+    },
+    {
+     "en": "An image is a particularly efficient form of information storage and one that is very accessible to visual interpretation.",
+     "vi": "Hình thức thông thường của dữ liệu ở dạng hình ảnh cho phép lưu trữ thông tin đặc biệt hiệu quả và là một hình thức rất dễ tiếp cận với giải đoán trực quan.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "The human visual system has an extraordinary pattern recognition capability that is in many ways superior to any existing machine processing techniques.",
+     "vi": "Hệ thống thị giác của con người có khả năng nhận dạng mẫu phi thường vượt trội hơn nhiều so với bất kỳ kỹ thuật xử lý nào dựa trên máy tính hiện có.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Nonetheless, even under the best conditions the eye is rarely capable of extracting all the information from an image.",
+     "vi": "Tuy nhiên, ngay cả trong những điều kiện tốt nhất, mắt người hiếm khi có khả năng trích xuất tất cả thông tin từ một hình ảnh.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "08",
+   "rows": [
+    {
+     "en": "Radiometric degradations, geometric distortions and noise introduced during recording, transmission and display of images or simply poor contrast in the final image may severely limit interpretation.",
+     "vi": "Sự suy giảm bức xạ, biến dạng hình học và nhiễu được đưa vào trong quá trình ghi, truyền và hiển thị hình ảnh hoặc đơn giản là độ tương phản kém trong hình ảnh có thể hạn chế đáng kể việc giải đoán..",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Digital image processing can be used to remove many flaws and enhance important characteristics, thus aiding in extracting information.",
+     "vi": "Xử lý hình ảnh kỹ thuật số có thể được sử dụng để loại bỏ nhiều sai sót và tăng cường các đặc điểm quan trọng, do đó hỗ trợ trong việc trích xuất thông tin.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Since the eye is limited in spatial, temporal and spectral sensitivity as well as sensitivity to brightness, it is often impossible to make all the information in image data visually explicit simultaneously.",
+     "vi": "Vì mắt người bị hạn chế về độ nhạy không gian, thời gian và phổ cũng như độ nhạy với độ sáng, nên thường không thể làm cho tất cả các thông tin trong dữ liệu hình ảnh rõ ràng đồng thời rõ ràng.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Machine processing is not limited to correction and enhancement procedures. Certain forms of pattern recognition and analysis are also possible.",
+     "vi": "Xử lý số không giới hạn trong các quy trình hiệu chỉnh và nâng cao chất lượng hình ảnh.Một số hình thức nhận dạng và phân tích mẫu cũng có thể được thực thi trên máy tính.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Photointerpretation is a subjective pattern recognition process in which success often depends on a wide variety of learned biases.",
+     "vi": "Giải đoán hình ảnh là một quá trình nhận dạng mẫu chủ quan, trong đó thành công thường phụ thuộc rất nhiều vào các kiến thức kinh nghiệm.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "09",
+   "rows": [
+    {
+     "en": "These biases, while essential for the expert photointerpreter, can also hinder analysis.",
+     "vi": "Những kinh nghiệm này, trong khi cần thiết cho chuyên gia giải đoán, cũng có thể cản trở việc phân tích.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Use of machine analysis will avoid these subjective biases (generally substituting a different set of biases) allowing effective analysis of features which would not be accessible to visual analysis.",
+     "vi": "Sử dụng phân tích bằng máy tính sẽ tránh các sai lệch chủ quan này và cho phép phân tích hiệu quả các đặc trưng không thể để phân tích dựa trên giải đoán hình ảnh trực quan.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Computer processing can also be used to perform routinely the intricate computations needed to explore complex spatial and spectral patterns not obvious to the eye.",
+     "vi": "Xử lý số cũng có thể được sử dụng để thực hiện thường xuyên các tính toán phức tạp cần thiết để khám phá các mô hình không gian và mẫu phổ phức tạp không rõ ràng đối với mắt người.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "The object of computer processing of image data is the extraction of useful information about the scene.",
+     "vi": "Đối tượng của xử lý dữ liệu ảnh trên máy tính là trích xuất thông tin hữu ích về cảnh ảnh.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Digital image processing techniques can be divided into two major groups: those whose purpose is to improve image quality for analysis by a human interpreter and those whose purpose is the extraction of information from the image by machine.",
+     "vi": "Các kỹ thuật xử lý ảnh số có thể được chia thành hai nhóm chính: Nhóm các kỹ thuật có mục đích cải thiện chất lượng hình ảnh để phân tích trực quan bởi người giải đoán và nhóm các kỹ thuật với mục đích là trích xuất thông tin từ hình ảnh bằng phần mềm máy tính.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "rows": [
+    {
+     "en": "The first group includes registration, overlaying, mosaicking, subjective enhancement of image features or any other manipulation of an image in order to prepare it for human interpretation.",
+     "vi": "Nhóm đầu tiên bao gồm đăng ký ảnh , chồng và ghép ảnh, tăng cường chất lượng ảnh một cách chủ quan để chuẩn bị cho việc giải đoán hình ảnh trực quan.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "The second group is concerned with the extraction of information from the images.",
+     "vi": "Nhóm thứ hai liên quan đến việc trích xuất thông tin từ các hình ảnh",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Both branches may include some form of preprocessing, i.e., quantitative restoration of images to correct for degradations and noise.",
+     "vi": "Cả hai nhánh có thể bao gồm một số dạng tiền xử lý, tức là khôi phục ảnh về mặt định lượng để hiệu chỉnh sự suy giảm chất lượng và hiệu chỉnh nhiễu.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "Information gained by visual analysis of an enhanced image is often used to aid machine analysis and vice versa.",
+     "vi": "Thông tin nhận được bởi phân tích trực quan đã được tăng cường chất lượng thường được dùng để hỗ trợ các kỹ thuật phân tích bằng máy tính và ngược lại.",
+     "star": "",
+     "note": ""
+    },
+    {
+     "en": "The first step is the formation and recording of an image. There are many devices operating on a wide range of physical principles that are capable of forming an image.",
+     "vi": "Bước đầu tiên là tạo ghi lại hình ảnh. Có nhiều thiết bị hoạt động theo nhiều nguyên lý vật lý khác nhau để tạo hình ảnh.",
+     "star": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "essay": [
+  {
+   "no": 1,
+   "question": "Can you describe the main components of Geoinformatics and explain its applications in both civilian and military fields?",
+   "keywords": "",
+   "bullets": [
+    "**Definition:** Geoinformatics is the science and technology that deals with geoinformation: its **acquisition, creation, storage, processing, presentation and dissemination**.",
+    "**Components (7): Computer science, Geodesy, Cartography, Photogrammetry, Remote Sensing, Global Positioning System (GPS/GNSS)** and **Geographic Information System (GIS)**.",
+    "**Civilian:** urban planning, natural-resource management, natural-hazard assessment, environmental management, transport and logistics, public services.",
+    "**Military:** planning strategies and **quick decision making**, terrain analysis, reconnaissance and intelligence, navigation and positioning, mapping the area of operations."
+   ],
+   "memo": "Địa tin học = 7 thành phần (CS, Geodesy, Carto, Photo, RS, GPS, GIS). Dân sự: quy hoạch, tài nguyên, thiên tai. Quân sự: quyết định nhanh, tác chiến, trinh sát.",
+   "table": null
+  },
+  {
+   "no": 2,
+   "question": "What are the main types of coordinate systems, and how are they applied in civilian mapping and military navigation?",
+   "keywords": "",
+   "bullets": [
+    "**Geographic coordinate system:** position by **latitude and longitude** (angles) on a datum/ellipsoid, e.g. WGS-84.",
+    "**Projected (plane) coordinate system: x, y** on a flat grid in metres, made by a map projection, e.g. **UTM** (VN-2000 with UTM zones in Vietnam).",
+    "**Cartesian geocentric system (X, Y, Z):** origin at the Earth's centre of mass, used by GNSS. In geodesy: **space-fixed, earth-fixed and local (horizontal)** systems.",
+    "**Civilian:** topographic and cadastral mapping, overlaying GIS layers, engineering survey, car/phone navigation.",
+    "**Military:** grid references (e.g. **MGRS**, based on UTM) to report positions of units and targets, artillery fire direction, route navigation, one common datum for all units and GPS."
+   ],
+   "memo": "3 loại: địa lý (kinh-vĩ độ), phẳng/chiếu (x,y – UTM), địa tâm (X,Y,Z). Dân sự: lập bản đồ. Quân sự: lưới tọa độ (MGRS), định vị mục tiêu, dẫn đường.",
+   "table": null
+  },
+  {
+   "no": 3,
+   "question": "Can you explain the main types of spatial data models and their applications in civilian GIS projects and military operations?",
+   "keywords": "",
+   "bullets": [
+    "**Vector model:** represents features as **points, lines and polygons** with attribute tables (precise location and boundary).",
+    "**Raster model:** a **grid of cells (pixels)** arranged in rows and columns, each cell holds a value; suitable for continuous data (imagery, elevation).",
+    "**TIN model: Triangulated Irregular Network** of triangles built from irregular points, used for terrain surfaces.",
+    "**Civilian:** vector for roads, parcels, boundaries, utilities; raster for satellite images, land cover, DEM; TIN for terrain and volume.",
+    "**Military:** vector for unit positions, routes, obstacles, boundaries; raster for imagery and elevation (line of sight, mobility); TIN for detailed terrain."
+   ],
+   "memo": "Vector (điểm-đường-vùng), Raster (ô lưới/pixel), TIN (tam giác). Dân sự: thửa đất, ảnh, DEM. Quân sự: vị trí đơn vị, ảnh, địa hình.",
+   "table": null
+  },
+  {
+   "no": 4,
+   "question": "What are the key components of Geodesy, and how is geodetic knowledge applied in civilian surveying and military positioning?",
+   "keywords": "",
+   "bullets": [
+    "**Definition:** Geodesy is the science concerned with the study of the **shape and dimensions of the Earth**.",
+    "**Two branches: gravimetry** (Earth's gravity field and its anomalies) and **positioning astronomy** (position of points through observation of stars and artificial satellites).",
+    "**Key elements:** reference ellipsoid and datum, geoid, geodetic control networks, satellite positioning (GNSS).",
+    "**Civilian:** control points for surveying, cadastre, construction and engineering, monitoring ground deformation.",
+    "**Military:** accurate positioning of units, targets and launch sites, one geodetic datum for maps, GPS and weapon systems, gravity data for navigation and trajectories."
+   ],
+   "memo": "Trắc địa: hình dạng-kích thước Trái đất; 2 nhánh: đo trọng lực + thiên văn định vị. Dân sự: lưới khống chế. Quân sự: định vị chính xác, chung datum.",
+   "table": null
+  },
+  {
+   "no": 5,
+   "question": "Can you describe the main elements of Cartography and how maps are used in civilian planning and military strategy?",
+   "keywords": "",
+   "bullets": [
+    "**Definition:** Cartography is the **science and art of designing, constructing and producing maps**, from field work to final printing and distribution.",
+    "**A map** is a drawing of the whole or part of the Earth's surface on a plane surface to a particular **scale**.",
+    "**Main elements:** scale, **map projection**, coordinate grid/graticule, **symbols and legend**, generalization, colour and lettering, title, north arrow.",
+    "**Civilian:** land-use and urban planning, transport, navigation, environmental management, education.",
+    "**Military:** studying terrain and routes, planning operations, locating positions and targets by grid, giving orders and coordinating units."
+   ],
+   "memo": "Bản đồ học = khoa học + nghệ thuật làm bản đồ. Yếu tố: tỷ lệ, phép chiếu, ký hiệu, lưới. Dân sự: quy hoạch. Quân sự: nghiên cứu địa hình, chỉ huy.",
+   "table": null
+  },
+  {
+   "no": 6,
+   "question": "What are the main types of Photogrammetry, and how is it used in civilian mapping and military reconnaissance?",
+   "keywords": "",
+   "bullets": [
+    "**Definition:** Photogrammetry is concerned with making **measurements of position and shape of objects with the help of photographs**.",
+    "**Types (by camera position): aerial** (vertical and oblique), **terrestrial / close-range**, and **satellite (space)** photogrammetry. By technology: analogue, analytical, digital.",
+    "**Civilian:** topographic mapping, architecture, engineering, manufacturing, quality control, police investigation, geology; products: DEM, orthophoto, 3D models.",
+    "**Military:** during **World War I**, aerial photography played an important role in gathering information about the **position and movements of enemy troops**; today: reconnaissance, target identification, damage assessment."
+   ],
+   "memo": "Đo ảnh: 3 loại (hàng không, mặt đất/cự ly gần, vệ tinh). Dân sự: bản đồ địa hình, kiến trúc, địa chất. Quân sự: trinh sát, vị trí địch (WWI).",
+   "table": null
+  },
+  {
+   "no": 7,
+   "question": "Can you explain the main types of Remote Sensing and its applications in civilian environmental monitoring and military intelligence?",
+   "keywords": "",
+   "bullets": [
+    "**Definition:** Remote sensing is the collection of data about an object **from a distance**, without direct physical contact, with the help of a remote sensor.",
+    "**Passive RS:** uses the **Sun's energy** (reflected sunlight). **Active RS:** the sensor sends its own radiation (e.g. **radar**) and records the returned signal.",
+    "**By spectrum: optical sensors** (0.3-15 um) and **microwave sensors**. Optical RS: panchromatic, multispectral, superspectral, hyperspectral and thermal.",
+    "**Civilian:** monitoring land, vegetation, water, atmosphere, forests, disasters; planning and development.",
+    "**Military:** intelligence and surveillance, detecting enemy positions and changes, radar imagery works day and night and through clouds."
+   ],
+   "memo": "Viễn thám: thụ động (mặt trời) vs chủ động (radar); quang học vs vi sóng. Dân sự: giám sát môi trường. Quân sự: tình báo, giám sát.",
+   "table": null
+  },
+  {
+   "no": 8,
+   "question": "What are the main components of GNSS, and how is it used in civilian navigation and military operations?",
+   "keywords": "",
+   "bullets": [
+    "**Three segments: space segment** (constellation of satellites), **control segment** (ground stations) and **user segment** (receivers).",
+    "**GPS example:** about **24 satellites** orbiting the Earth every **12 hours** at an altitude of about **20,200 km**; they broadcast signals giving precise **time, location and velocity**. Other systems: GLONASS, Galileo, BeiDou.",
+    "**Civilian (5 categories): location, navigation, tracking, mapping** (and timing); Location Based Services (LBS), aviation (e.g. GAGAN/SBAS).",
+    "**Military:** navigation of troops, vehicles, ships and aircraft; tracking forces; guiding weapons; mapping and survey; time synchronisation."
+   ],
+   "memo": "GNSS = 3 phân đoạn: không gian, điều khiển, người dùng. GPS: 24 vệ tinh, 20.200 km. Dân sự: định vị-dẫn đường-theo dõi-lập bản đồ. Quân sự: dẫn đường, vũ khí chính xác.",
+   "table": null
+  },
+  {
+   "no": 9,
+   "question": "Can you describe the main components of GIS and its applications in civilian decision-making and military planning?",
+   "keywords": "",
+   "bullets": [
+    "**GIS** integrates **hardware, software and data** for capturing, managing, analysing and displaying geographically referenced information.",
+    "**Components (5):** computer systems (hardware), software, **spatial data (the major component)**, data management and analysis procedures, and **people**. Information is shared through a network.",
+    "**Civilian:** urban planning, natural-resource management, natural-hazard assessment, environmental management, emergency planning, logistics and transport, business and public services; Web GIS.",
+    "**Military:** terrain and mobility analysis, line-of-sight, route and deployment planning, logistics support, situation display for commanders."
+   ],
+   "memo": "GIS gồm 5 thành phần: phần cứng, phần mềm, DỮ LIỆU (chính), quy trình, con người. Dân sự: ra quyết định quy hoạch. Quân sự: phân tích địa hình, lập kế hoạch.",
+   "table": null
+  },
+  {
+   "no": 10,
+   "question": "What are the main types of terrain data and analysis methods, and how are they applied in civilian infrastructure planning and military operations?",
+   "keywords": "",
+   "bullets": [
+    "**Terrain data: DEM** (bare-earth elevation grid), **DSM** (surface incl. trees and buildings), **TIN**, **contour lines**, LiDAR/photogrammetric point clouds.",
+    "**Analysis methods: slope and aspect**, **viewshed / line of sight**, **hydrological analysis** (flow direction, watershed), profiles and cross-sections, cut-and-fill volume, 3D visualisation.",
+    "**Civilian:** route selection for roads, railways and pipelines, site selection, flood and drainage studies, earthwork volumes.",
+    "**Military:** observation and fields of fire, cover and concealment, mobility (GO / NO-GO areas), choosing routes, landing zones, radio line-of-sight."
+   ],
+   "memo": "Dữ liệu: DEM, DSM, TIN, đồng mức. Phân tích: độ dốc, tầm nhìn, thủy văn. Dân sự: tuyến đường, lũ. Quân sự: tầm quan sát, cơ động, che giấu.",
+   "table": null
+  },
+  {
+   "no": 11,
+   "question": "What is a Digital Elevation Model (DEM), and how is it used in terrain analysis?",
+   "keywords": "Raster, Elevation, Surface, Terrain, Hydrology, Planning.",
+   "bullets": [
+    "A **DEM** is a **raster (grid)** representation of the **bare-earth terrain surface**: each cell stores an **elevation** value. It does not include vegetation or buildings.",
+    "**Uses in terrain analysis:** calculating **slope and aspect**, hillshade and 3D views, **contours**, **viewshed**, and **hydrology** (flow direction, flow accumulation, watersheds, drainage network).",
+    "**Applications: planning** of roads, dams and construction, flood modelling, and military terrain study."
+   ],
+   "memo": "DEM = ô lưới độ cao của mặt đất trơn (không cây, nhà). Dùng tính độ dốc, hướng dốc, đồng mức, thủy văn, quy hoạch.",
+   "table": null
+  },
+  {
+   "no": 12,
+   "question": "Can you explain the difference between DEM and DSM (Digital Surface Model)? In which fields is DSM commonly applied?",
+   "keywords": "DSM, Terrain, Vegetation, Buildings, Natural Surface, Urban Planning.",
+   "bullets": [
+    "**DEM:** the **bare-earth (natural) terrain** only, with vegetation, buildings and other objects removed.",
+    "**DSM:** the **top surface** as first seen by the sensor, including **vegetation, buildings** and other features on the terrain.",
+    "**Relation:** DSM - DEM = height of objects (tree canopy, building height).",
+    "**DSM is commonly used in: urban planning** and 3D city models, telecommunication (signal line-of-sight), forestry (canopy height), aviation obstacle mapping, flood and solar studies."
+   ],
+   "memo": "DEM = đất trần; DSM = bề mặt có cây + nhà. DSM dùng cho quy hoạch đô thị, mô hình 3D thành phố, viễn thông, lâm nghiệp.",
+   "table": null
+  },
+  {
+   "no": 13,
+   "question": "How does the Triangulated Irregular Network (TIN) model work, and why is it used in terrain analysis?",
+   "keywords": "TIN, Triangles, Accuracy, Data Points, Irregular Grid, Complex Terrain.",
+   "bullets": [
+    "**How it works:** a TIN connects **irregularly spaced data points (x, y, z)** into a network of **non-overlapping triangles** (usually Delaunay triangulation). Each triangle is a plane defined by three points, so slope and aspect can be calculated.",
+    "**Why used:** more points are placed where the terrain is **complex** (ridges, valleys, breaklines) and fewer on flat areas, so it gives **high accuracy** with less data than a regular grid.",
+    "**Applications:** terrain modelling, contouring, volume calculation, 3D visualisation."
+   ],
+   "memo": "TIN = lưới tam giác không đều nối các điểm (x,y,z). Dày ở địa hình phức tạp, thưa ở chỗ bằng → chính xác, tiết kiệm.",
+   "table": null
+  },
+  {
+   "no": 14,
+   "question": "Why are coordinate systems important for mapping and spatial data representation?",
+   "keywords": "Latitude, Longitude, Datum, UTM, Projection, Global Positioning.",
+   "bullets": [
+    "They give every feature a **unique, unambiguous location** (latitude/longitude or x, y) so that it can be **found, measured and mapped**.",
+    "A basic principle in GIS is that **map layers from different sources must align spatially**; this needs a common **datum and projection**.",
+    "They allow measuring **distance, area and direction**, and link maps with **global positioning** (GPS uses WGS-84).",
+    "**Examples:** geographic coordinates (latitude, longitude), projected systems such as **UTM**."
+   ],
+   "memo": "Tọa độ cho vị trí duy nhất, giúp chồng lớp bản đồ khớp nhau (cùng datum + phép chiếu), đo khoảng cách/diện tích, dùng với GPS.",
+   "table": null
+  },
+  {
+   "no": 15,
+   "question": "What are map projections, and how do they affect the accuracy of spatial data?",
+   "keywords": "Distortion, Cylindrical, Planar, Conic, Scale, Transformation, Representation.",
+   "bullets": [
+    "A **map projection** uses **mathematical formulas** to transform spherical coordinates on the globe into flat, planar coordinates.",
+    "A spheroid cannot be flattened without tearing (like an orange peel), so every projection causes **distortion** in **shape, area, distance or direction**.",
+    "**Classes by projection surface: cylindrical** (e.g. Mercator, conformal), **conic** (mid-latitudes, e.g. Lambert Conformal Conic), **planar / azimuthal** (polar regions). Contact can be **tangent** or **secant**; distortion is zero at the line of contact and grows with distance.",
+    "**Effect on accuracy:** choose a projection that keeps the property you need (conformal, equal-area, equidistant) and use coordinate **transformation** when combining data."
+   ],
+   "memo": "Phép chiếu = công thức chuyển cầu → phẳng; luôn có biến dạng (hình dạng, diện tích, khoảng cách, hướng). 3 loại: trụ, nón, phẳng.",
+   "table": null
+  },
+  {
+   "no": 16,
+   "question": "How does the Universal Transverse Mercator (UTM) coordinate system differ from geographic coordinate systems, and when is it used?",
+   "keywords": "Zones, Grid, Cartesian, Northing, Easting, Mapping Precision, Applications.",
+   "bullets": [
+    "**Geographic system: spherical**, angular units (degrees of latitude and longitude); distances and areas are not constant.",
+    "**UTM:** a **projected, Cartesian (x, y) grid** in **metres**, based on the Transverse Mercator projection. The world (80S to 84N) is divided into **60 zones, each 6 degrees wide**; position = **Easting and Northing**.",
+    "**Advantage:** simple distance and area calculation and **high mapping precision** inside a zone.",
+    "**Used for:** large-scale topographic and military maps (MGRS), engineering and survey, GIS and GPS applications over local areas."
+   ],
+   "memo": "Địa lý = góc (độ) trên cầu; UTM = lưới Descartes (mét) chia 60 múi 6°, tọa độ Easting/Northing. UTM dùng bản đồ địa hình, quân sự, kỹ thuật.",
+   "table": null
+  },
+  {
+   "no": 17,
+   "question": "Can you briefly describe how remote sensing works? Sources of electromagnetic radiation in remote sensing?",
+   "keywords": "electromagnetic radiation, reflection, emission, satellite, sensor, sun, earth.",
+   "bullets": [
+    "**How it works:** a **sensor** on a satellite, aircraft or other platform records the **electromagnetic radiation reflected or emitted** by features on the Earth's surface and reproduces it as an **image** (numerical values).",
+    "**Process:** energy source -> travels through atmosphere -> **interacts with the target** (reflection / emission) -> recorded by the sensor -> transmitted, processed and interpreted.",
+    "**Sources of radiation:** (1) the **Sun** (reflected sunlight, passive RS); (2) the **Earth itself** (emitted thermal radiation); (3) **artificial sources** from the sensor, e.g. **radar** (active RS)."
+   ],
+   "memo": "Cảm biến ghi bức xạ điện từ phản xạ/phát xạ từ mặt đất thành ảnh. Nguồn: Mặt trời (thụ động), Trái đất (phát nhiệt), cảm biến tự phát (radar – chủ động).",
+   "table": null
+  },
+  {
+   "no": 18,
+   "question": "Please describe the history of the Landsat satellite program? Characteristics of Landsat 8 satellite data?",
+   "keywords": "remote sensing, Landsat, 1972, 11 bands.",
+   "bullets": [
+    "**History:** Landsat is a joint **NASA and USGS** programme and the longest continuous record of Earth observation from space. **Landsat 1 was launched in 1972**; later satellites followed (Landsat 7 in 1999, **Landsat 8 in 2013**, Landsat 9 in 2021).",
+    "**Landsat 8 sensors: OLI** (Operational Land Imager, 9 bands) and **TIRS** (Thermal Infrared Sensor, 2 bands) = **11 bands**.",
+    "**Resolution: 30 m** multispectral, **15 m** panchromatic (band 8), **100 m** thermal; swath **185 km**; revisit cycle **16 days**.",
+    "**Data:** free of charge; used for land cover, vegetation (**NDVI**), water, urban change."
+   ],
+   "memo": "Landsat: NASA + USGS, vệ tinh đầu 1972; Landsat 8 (2013): 11 kênh (OLI 9 + TIRS 2), 30 m, chu kỳ 16 ngày, ảnh miễn phí.",
+   "table": null
+  },
+  {
+   "no": 19,
+   "question": "Please describe the NDVI vegetation index? How to calculate NDVI index from Landsat 8 satellite images?",
+   "keywords": "Rouse (1973), spectral index, vegetation index, red, near-infrared, NDVI.",
+   "bullets": [
+    "**NDVI** = **Normalized Difference Vegetation Index**, a spectral (vegetation) index proposed by **Rouse et al. (1973)**.",
+    "**Principle:** healthy vegetation **reflects strongly in near-infrared** and **absorbs red** light.",
+    "**Formula: NDVI = (NIR - Red) / (NIR + Red)**; values range from **-1 to +1** (water and cloud negative or near 0, bare soil low, dense green vegetation high, about 0.6-0.9).",
+    "**Landsat 8:** NIR = **Band 5**, Red = **Band 4**, so **NDVI = (B5 - B4) / (B5 + B4)** (use reflectance values, calculate with the raster calculator in GIS)."
+   ],
+   "memo": "NDVI (Rouse, 1973) = (NIR − Red)/(NIR + Red), từ −1 đến +1. Landsat 8: (B5 − B4)/(B5 + B4). Thực vật xanh: NIR cao, Red thấp.",
+   "table": null
+  },
+  {
+   "no": 20,
+   "question": "Please describe the characteristics of Sentinel 2 satellite images? What are some application areas of Sentinel 2 satellite data?",
+   "keywords": "Sentinel 2, Multiscanner instrument, 13 band, spatial resolution, monitoring resources and environment.",
+   "bullets": [
+    "**Sentinel-2:** Earth observation mission of the **European Space Agency (ESA)** under the Copernicus programme; two satellites, **2A (2015) and 2B (2017)**.",
+    "**Sensor: MultiSpectral Instrument (MSI)** with **13 spectral bands** (visible, near-infrared, red-edge, short-wave infrared).",
+    "**Spatial resolution: 10 m** (4 bands), **20 m** (6 bands), **60 m** (3 bands); swath **290 km**; revisit about **5 days** with two satellites; data are free.",
+    "**Applications: monitoring resources and environment**: land cover and land use, agriculture and crops, forests, water and coast, floods and fires (disaster management), urban growth."
+   ],
+   "memo": "Sentinel-2 (ESA): 2 vệ tinh, MSI 13 kênh, độ phân giải 10/20/60 m, 5 ngày/lần, miễn phí. Ứng dụng: giám sát tài nguyên, môi trường, nông-lâm nghiệp, thiên tai.",
+   "table": null
+  },
+  {
+   "no": 21,
+   "question": "What is the geometric error of satellite images? What are some geometric correction methods?",
+   "keywords": "geometric error, geometric correction, ground control points, Afine, Polynomial methods.",
+   "bullets": [
+    "**Geometric error:** distortion of the **position, shape or scale** of features in an image, so it does not match the map. **Causes:** satellite altitude, attitude and velocity changes, Earth rotation and curvature, sensor scanning geometry, terrain relief.",
+    "**Geometric correction:** transforming the image to a map coordinate system (**georeferencing / registration**) using **ground control points (GCPs)** with known coordinates.",
+    "**Methods: Affine** transformation (first-order polynomial: shift, rotation, scale, skew), higher-order **Polynomial** methods (2nd, 3rd order), and **orthorectification** with a DEM; then **resampling** (nearest neighbour, bilinear, cubic convolution). Accuracy is checked by **RMSE**."
+   ],
+   "memo": "Sai số hình học = ảnh bị méo vị trí/hình dạng. Hiệu chỉnh bằng điểm khống chế mặt đất (GCP) + phép biến đổi Affine / đa thức, rồi lấy mẫu lại.",
+   "table": null
+  },
+  {
+   "no": 22,
+   "question": "What is spatial resolution? Can you give examples of spatial resolution of remote sensing data?",
+   "keywords": "remote sensing, sensor, spatial resolution, Landsat, Sentinel.",
+   "bullets": [
+    "**Spatial resolution** is the **size of the smallest object (ground area) that a sensor can distinguish**, usually the **pixel size on the ground**. The smaller the pixel, the more detail.",
+    "**Examples: Landsat 8:** 30 m (15 m panchromatic, 100 m thermal). **Sentinel-2:** 10 m, 20 m and 60 m. **MODIS:** 250 m, 500 m and 1000 m. **Very high resolution commercial satellites** (e.g. WorldView): below 1 m.",
+    "**Note:** high resolution = small area and more data; low resolution = large area coverage."
+   ],
+   "memo": "Độ phân giải không gian = kích thước pixel ngoài thực địa (nhỏ hơn = chi tiết hơn). VD: Landsat 8 – 30 m; Sentinel-2 – 10/20/60 m; MODIS – 250-1000 m.",
+   "table": null
+  },
+  {
+   "no": 23,
+   "question": "What is a spatial database? List the steps to create a spatial database?",
+   "keywords": "spatial data, database, data collection, data editing.",
+   "bullets": [
+    "A **spatial database** is an organised collection of **spatial data (location, geometry) and attribute data** stored so that it can be managed, queried and updated efficiently.",
+    "**Steps:** (1) define requirements and **design** the database (data model, scale, coordinate system); (2) **data collection** (field survey/GPS, digitising or scanning maps, remote sensing, existing data); (3) **data input / conversion**; (4) **data editing**: correct errors, georeference, set topology, transform projection; (5) link **attribute data** and metadata; (6) store, check quality, **update and maintain**."
+   ],
+   "memo": "CSDL không gian = dữ liệu vị trí + thuộc tính. Các bước: thiết kế → thu thập → nhập → chỉnh sửa → gắn thuộc tính → lưu trữ & cập nhật.",
+   "table": null
+  },
+  {
+   "no": 24,
+   "question": "What is a spatial database management system? Name some spatial database management systems?",
+   "keywords": "database management system, spatial data, PostGIS",
+   "bullets": [
+    "A **spatial DBMS** is software that **stores, manages, queries and analyses spatial and non-spatial data** in a database, using **spatial data types** (point, line, polygon), **spatial indexes** and **spatial functions** (SQL).",
+    "**Examples: PostgreSQL / PostGIS**, Oracle Spatial, Microsoft SQL Server (spatial), MySQL (spatial), SQLite / SpatiaLite, ArcSDE / Esri geodatabase."
+   ],
+   "memo": "Hệ quản trị CSDL không gian lưu trữ và truy vấn dữ liệu không gian (kiểu hình học, chỉ mục không gian). VD: PostGIS, Oracle Spatial, SQL Server, SpatiaLite.",
+   "table": null
+  },
+  {
+   "no": 25,
+   "question": "What is spatial data analysis? Name some spatial analysis methods that you know?",
+   "keywords": "spatial analysis, measurement",
+   "bullets": [
+    "**Spatial data analysis** is the set of techniques used to **examine the location, attributes and relationships of geographic features** in order to find patterns and support decisions.",
+    "**Methods: measurement** (length, perimeter, area, distance), **query and selection**, **buffering**, **overlay** (intersect, union, clip), **network analysis** (shortest path), **surface analysis** (slope, aspect, viewshed), **interpolation**, spatial statistics (clusters, hot spots), map-based exploration (classification, aggregation, map comparison)."
+   ],
+   "memo": "Phân tích không gian = xem xét vị trí, thuộc tính, quan hệ. Phương pháp: đo đạc, truy vấn, vùng đệm, chồng lớp, mạng lưới, bề mặt, nội suy.",
+   "table": null
+  },
+  {
+   "no": 26,
+   "question": "Describe the basic components of the total station instruments and their applications.",
+   "keywords": "Total station instruments, EDM, horizotal angle measuring, vertical angle measuring, microprocessor, normal mode, tracking mode.",
+   "bullets": [
+    "A **total station** is an electronic instrument that combines an **electronic theodolite** and an **electronic distance meter (EDM)** with a **microprocessor**.",
+    "**Basic components: EDM** (measures distance with infrared/laser), **horizontal angle measuring** unit, **vertical angle measuring** unit, **microprocessor** (calculates horizontal distance, height difference and coordinates), keyboard and display, memory / data collector, telescope and levelling base.",
+    "**Modes: normal mode** (standard, most accurate measurement) and **tracking mode** (fast, continuous measurement for moving targets and stake-out, lower precision).",
+    "**Applications:** topographic and control surveys, **establishing contours**, setting out (stake-out) in construction, traversing, deformation monitoring."
+   ],
+   "memo": "Máy toàn đạc điện tử = máy kinh vĩ + EDM + bộ vi xử lý. Gồm: đo góc ngang, góc đứng, EDM, vi xử lý. 2 chế độ: normal (chính xác), tracking (nhanh).",
+   "table": null
+  },
+  {
+   "no": 27,
+   "question": "Describe the definition of the contour and the methods to establish the contours.",
+   "keywords": "Contour, trace contour method, controlling-point method, total station instrument, equal elevation.",
+   "bullets": [
+    "**Contour:** an imaginary line on the ground (and on a map) that **joins points of equal elevation**. The vertical distance between two contours is the **contour interval**; closely spaced contours = steep slope.",
+    "**Methods to establish contours (directly or indirectly):**",
+    "**1. Trace contour method (direct):** find and follow points of the same elevation on the ground with a level or **total station**, mark them, then survey and plot them.",
+    "**2. Controlling-point method (indirect):** measure the positions and elevations of **key terrain points** (ridges, valleys, breaks of slope) with a **total station**, plot them, then **interpolate** contours between the points."
+   ],
+   "memo": "Đường đồng mức = nối các điểm cùng độ cao. 2 phương pháp: theo dõi/lần theo đường đồng mức (trực tiếp) và điểm khống chế (đo điểm đặc trưng rồi nội suy).",
+   "table": null
+  },
+  {
+   "no": 28,
+   "question": "Discuss the advantages of orthophotos as compared to maps.",
+   "keywords": "Orthophotos, maps, advantages, aerial photo.",
+   "bullets": [
+    "An **orthophoto** is an **aerial photo corrected** for tilt and relief displacement, so it has a **uniform scale** and can be used like a map.",
+    "**Advantages over maps:** (1) shows **all details of the real ground** (real images, not selected symbols); (2) **faster and cheaper** to produce and easier to **update**; (3) you can **measure** distances, areas and directions directly; (4) easy to interpret, even for non-experts; (5) good **background layer in GIS** and can be combined with other data."
+   ],
+   "memo": "Ảnh trực giao = ảnh hàng không đã nắn chỉnh, tỷ lệ đều như bản đồ. Ưu điểm: thể hiện đầy đủ chi tiết thực, nhanh-rẻ, dễ cập nhật, đo được, dễ đọc.",
+   "table": null
+  },
+  {
+   "no": 29,
+   "question": "Describe the characteristics of spatial data?",
+   "keywords": "spatial data, vector data, raster data",
+   "bullets": [
+    "**Spatial data describe both the location and the characteristics of spatial features**: **geometry (where)** and **attributes (what)**; often also **time**.",
+    "**Spatial relationships:** adjacency, connectivity, containment (topology).",
+    "**Two main formats: vector data** (points, lines, polygons) and **raster data** (grid of cells).",
+    "**Other characteristics:** based on a **coordinate system and scale**, quality depends on accuracy and resolution, large volume, layers must **align spatially**."
+   ],
+   "memo": "Dữ liệu không gian = vị trí (hình học) + thuộc tính (+ thời gian), có quan hệ không gian, 2 dạng: vector và raster.",
+   "table": null
+  },
+  {
+   "no": 30,
+   "question": "Please compare the advantages and disadvantages of vector and raster spatial data?",
+   "keywords": "spatial data, vector data, raster data",
+   "bullets": [],
+   "memo": "Vector: chính xác vị trí-ranh giới, gọn nhẹ, nhưng cấu trúc phức tạp, phân tích chậm. Raster: đơn giản, phân tích dễ, hợp bề mặt liên tục, nhưng kém chính xác, nặng file.",
+   "table": [
+    {
+     "label": "Vector data",
+     "pros": [
+      "Precise location and boundary of features",
+      "Compact data storage; topology is possible",
+      "Good for discrete features (roads, parcels, boundaries) and high-quality cartographic output",
+      "Attributes are linked to each feature"
+     ],
+     "cons": [
+      "Complex data structure",
+      "Overlay and spatial analysis are more complicated and slower",
+      "Not suitable for continuous surfaces (elevation, imagery)"
+     ]
+    },
+    {
+     "label": "Raster data",
+     "pros": [
+      "Simple data structure: a matrix of rows and columns with fixed cell locations",
+      "Much easier to manipulate, aggregate and analyse (map algebra, overlay)",
+      "Good for continuous surfaces and for images (satellite, DEM)"
+     ],
+     "cons": [
+      "Lacks the precision of vector in location and boundary",
+      "Large file size, depends on cell size (resolution)",
+      "Pixelated look; less attribute detail per cell"
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "Geoinformatics",
+   "địa tin học"
+  ],
+  [
+   "Geomatics",
+   "địa tin học (cách gọi ở Bắc Mỹ)"
+  ],
+  [
+   "Geodesy",
+   "trắc địa"
+  ],
+  [
+   "Cartography",
+   "bản đồ học"
+  ],
+  [
+   "Photogrammetry",
+   "đo ảnh"
+  ],
+  [
+   "Remote sensing",
+   "viễn thám"
+  ],
+  [
+   "GIS",
+   "hệ thông tin địa lý"
+  ],
+  [
+   "GNSS / GPS",
+   "hệ định vị vệ tinh toàn cầu"
+  ],
+  [
+   "Gravimetry",
+   "đo trọng lực"
+  ],
+  [
+   "Positioning astronomy",
+   "thiên văn định vị"
+  ],
+  [
+   "Spatial data",
+   "dữ liệu không gian"
+  ],
+  [
+   "Geospatial data",
+   "dữ liệu địa không gian"
+  ],
+  [
+   "Attribute",
+   "thuộc tính"
+  ],
+  [
+   "Vector",
+   "dữ liệu vector"
+  ],
+  [
+   "Raster",
+   "dữ liệu raster (lưới ô)"
+  ],
+  [
+   "Cell / Pixel",
+   "ô / điểm ảnh"
+  ],
+  [
+   "TIN",
+   "mạng lưới tam giác không đều"
+  ],
+  [
+   "DEM",
+   "mô hình số độ cao"
+  ],
+  [
+   "DSM",
+   "mô hình số bề mặt"
+  ],
+  [
+   "Contour",
+   "đường đồng mức"
+  ],
+  [
+   "Contour interval",
+   "khoảng cao đều"
+  ],
+  [
+   "Elevation",
+   "độ cao"
+  ],
+  [
+   "Slope / Aspect",
+   "độ dốc / hướng dốc"
+  ],
+  [
+   "Terrain",
+   "địa hình"
+  ],
+  [
+   "Viewshed / line of sight",
+   "vùng nhìn thấy / đường ngắm"
+  ],
+  [
+   "Map scale",
+   "tỷ lệ bản đồ"
+  ],
+  [
+   "Map projection",
+   "phép chiếu bản đồ"
+  ],
+  [
+   "Spheroid / ellipsoid",
+   "mặt elipsoid"
+  ],
+  [
+   "Datum",
+   "hệ quy chiếu (gốc tọa độ)"
+  ],
+  [
+   "Coordinate system",
+   "hệ tọa độ"
+  ],
+  [
+   "Reference system",
+   "hệ quy chiếu"
+  ],
+  [
+   "Reference frame",
+   "khung quy chiếu"
+  ],
+  [
+   "Latitude / Longitude",
+   "vĩ độ / kinh độ"
+  ],
+  [
+   "Meridian",
+   "kinh tuyến"
+  ],
+  [
+   "Parallel",
+   "vĩ tuyến"
+  ],
+  [
+   "Prime meridian",
+   "kinh tuyến gốc"
+  ],
+  [
+   "Equator",
+   "xích đạo"
+  ],
+  [
+   "Easting / Northing",
+   "tọa độ Đông / Bắc"
+  ],
+  [
+   "Zone",
+   "múi (chiếu)"
+  ],
+  [
+   "Graticule",
+   "lưới kinh vĩ tuyến"
+  ],
+  [
+   "Conformal",
+   "bảo giác (giữ góc)"
+  ],
+  [
+   "Distortion",
+   "sự biến dạng"
+  ],
+  [
+   "Tangent / Secant",
+   "tiếp xúc / cắt"
+  ],
+  [
+   "Standard parallel",
+   "vĩ tuyến chuẩn"
+  ],
+  [
+   "Central meridian",
+   "kinh tuyến trung ương"
+  ],
+  [
+   "Conic / Cylindrical / Planar",
+   "(phép chiếu) nón / trụ / phẳng"
+  ],
+  [
+   "Developable surface",
+   "mặt có thể trải phẳng"
+  ],
+  [
+   "Apex",
+   "đỉnh (của hình nón)"
+  ],
+  [
+   "Constellation",
+   "chòm vệ tinh"
+  ],
+  [
+   "Space / Control / User segment",
+   "phân đoạn không gian / điều khiển / người dùng"
+  ],
+  [
+   "Receiver",
+   "máy thu"
+  ],
+  [
+   "Electromagnetic radiation",
+   "bức xạ điện từ"
+  ],
+  [
+   "Wavelength",
+   "bước sóng"
+  ],
+  [
+   "Band",
+   "kênh phổ"
+  ],
+  [
+   "Reflect / Emit",
+   "phản xạ / phát xạ"
+  ],
+  [
+   "Passive / Active",
+   "thụ động / chủ động"
+  ],
+  [
+   "Sensor",
+   "bộ cảm biến"
+  ],
+  [
+   "Optical / Microwave",
+   "quang học / vi sóng"
+  ],
+  [
+   "Multispectral / Hyperspectral",
+   "đa phổ / siêu phổ"
+  ],
+  [
+   "Spatial resolution",
+   "độ phân giải không gian"
+  ],
+  [
+   "Orthophoto",
+   "ảnh trực giao"
+  ],
+  [
+   "Aerial photograph",
+   "ảnh hàng không"
+  ],
+  [
+   "Geometric correction",
+   "hiệu chỉnh hình học"
+  ],
+  [
+   "Ground control point (GCP)",
+   "điểm khống chế mặt đất"
+  ],
+  [
+   "Resampling",
+   "lấy mẫu lại"
+  ],
+  [
+   "NDVI",
+   "chỉ số thực vật khác biệt chuẩn hóa"
+  ],
+  [
+   "Near-infrared / Red",
+   "cận hồng ngoại / kênh đỏ"
+  ],
+  [
+   "Total station",
+   "máy toàn đạc điện tử"
+  ],
+  [
+   "EDM",
+   "đo khoảng cách điện tử"
+  ],
+  [
+   "Horizontal / vertical angle",
+   "góc bằng / góc đứng"
+  ],
+  [
+   "Spatial database",
+   "cơ sở dữ liệu không gian"
+  ],
+  [
+   "DBMS",
+   "hệ quản trị cơ sở dữ liệu"
+  ],
+  [
+   "Buffer",
+   "vùng đệm"
+  ],
+  [
+   "Overlay",
+   "chồng xếp lớp"
+  ],
+  [
+   "Interpolation",
+   "nội suy"
+  ],
+  [
+   "Reconnaissance",
+   "trinh sát"
+  ],
+  [
+   "Acquisition",
+   "thu nhận"
+  ],
+  [
+   "Dissemination",
+   "phổ biến"
+  ],
+  [
+   "Hazard",
+   "thiên tai / mối nguy"
+  ],
+  [
+   "Decision making",
+   "ra quyết định"
+  ]
+ ],
+ "facts": [
+  "**GPS:** about **24 satellites**, orbit every **12 hours**, altitude about **20,200 km**; 3 segments: space, control, user; 5 categories: location, navigation, tracking, mapping (+ timing).",
+  "**LBS:** primarily used in emergency services. **GAGAN** = SBAS of the **Indian** government (Airport Authority of India + ISRO).",
+  "**Geoinformatics** = photogrammetry + remote sensing + GIS. **Geomatics:** first used in **Canada, Laval University, early 1980s**; used in North America (Geoinformatics: Europe, ITC Netherlands). **Jachimski (2001)** defined geoinformatics; **Michalak (2000)**: geomatics = geoinformatics.",
+  "**Longitude** 0-180° E/W from the prime meridian (Greenwich); **latitude** 0-90° N/S from the equator. 45°52'30\" = **45.875°**; 1 rad = **57.2958°**; 1° = 0.01745 rad.",
+  "**Datum:** NAD27 (about **26,000** stations) -> NAD83 (**250,000** stations, Doppler satellite data; updates use **GPS**).",
+  "**Map scale** 1:24,000: 1 cm = 24,000 cm = **240 m**; 1:24,000 is a **larger scale** than 1:100,000.",
+  "**Remote sensing:** optical sensors **0.3-15 um**; microwave sensors in the microwave region; **passive** = Sun's energy, **active** = sensor sends its own radiation (radar).",
+  "**Web mapping timeline: 1996** MapQuest; **1997** USGS; **2001** U.S. Census Bureau; **2004** NOAA World Wind (free, open-source); **2005** Google Maps and Google Earth (popular).",
+  "**Earth-fixed system (TRS):** origin = geocentre; z-axis = **CTP** (mean pole 1900-1905); **ITRF** produced almost **annually**; a = **6,378,137.0 m**, f = **1/298.257222101**.",
+  "**Space-fixed system (CRS):** x-axis to the **vernal equinox**, z-axis to the **mean rotation axis**; angles: **right ascension, declination**; realised by **VLBI** and the satellite **HIPPARCOS**.",
+  "**Landsat: 1972**, NASA/USGS; Landsat 8 = **11 bands** (OLI 9 + TIRS 2), 30 m, 16 days. **Sentinel-2:** ESA, MSI, **13 bands**, 10/20/60 m, about 5 days.",
+  "**NDVI** (Rouse, **1973**) = (NIR - Red)/(NIR + Red); Landsat 8: (**B5 - B4**)/(**B5 + B4**). **UTM:** 60 zones x 6°; Easting/Northing in metres."
+ ],
+ "summary": [
+  {
+   "title": "A1. Bài đọc dài – TRẮC NGHIỆM (nội dung đáp án đúng)",
+   "items": [
+    {
+     "no": "01",
+     "title": "Global Positioning System",
+     "answers": [
+      "A constellation of about 24 satellites",
+      "Information segment",
+      "Navigation",
+      "Are only used in emergency services",
+      "Planned regional SBAS by the Indian government"
+     ]
+    },
+    {
+     "no": "02",
+     "title": "Geographic coordinate system",
+     "answers": [
+      "The reference system for locating spatial features on the Earth’s surface",
+      "Lines of equal longitude",
+      "Greenwich, England",
+      "It is 120° west of the prime meridian and 60° north of the equator. (!) xem ghi chú ở đề",
+      "DMS, DD and rad"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "Geographic Information System",
+     "answers": [
+      "Hardware, software and data",
+      "Political system",
+      "Data",
+      "Through network",
+      "GIS has no application"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "Remote Sensing",
+     "answers": [
+      "The collection of data about an object from a distance",
+      "Monitor/measure phenomena in lithosphere, biosphere, hydrosphere, atmosphere",
+      "These sensors are positioned near the object of interest",
+      "Between 0.3 and 15 μm of the electromagnetic spectrum.",
+      "In the microwave region of the electromagnetic spectrum"
+     ]
+    },
+    {
+     "no": "06",
+     "title": "Web mapping",
+     "answers": [
+      "Through a browser",
+      "2001",
+      "A commercial program",
+      "2005",
+      "OpenStreetMaps"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A2. Bài đọc dài – TRẢ LỜI NGẮN",
+   "items": [
+    {
+     "no": "07",
+     "title": "HIERARCHY OF REFERENCE SYSTEMS?",
+     "answers": [
+      "Central mathematical element of any geodetic reference system",
+      "Origin (3 elements), orientation of axes (3 elements), scale",
+      "A set of constants, models and parameters",
+      "Because the same set definitions is used everywhere",
+      "Consistent with the conventions of the corresponding reference system"
+     ]
+    },
+    {
+     "no": "08",
+     "title": "SPACE-FIXED REFERENCE SYSTEMS",
+     "answers": [
+      "An approximation of inertial system",
+      "Three (!) xem ghi chú ở đề",
+      "At the barycentre of the solar system or the mass centre of the earth",
+      "It provides set of catalogue information for realization of CRS",
+      "The direction of the mean rotation axis of the earth"
+     ]
+    },
+    {
+     "no": "09",
+     "title": "EARTH-FIXED REFERENCE SYSTEMS",
+     "answers": [
+      "It gives position of points on Earth",
+      "Centre of mass of Earth including oceans and atmosphere (!) xem ghi chú ở đề",
+      "The mean position of the rotation axis of the earthduring 1900 to 1905.",
+      "Anually",
+      "CTP"
+     ]
+    },
+    {
+     "no": "10",
+     "title": "PROJECTED COORDINATE SYSTEMS",
+     "answers": [
+      "On a flat, twodimensional surface",
+      "By two values",
+      "The mathematical conversion from spheroid to flat plane",
+      "Shape, area, distance, or direction",
+      "It has constant lengths, angles, and areas across the two dimensions"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "B. Bài đọc ngắn – TRẢ LỜI NGẮN",
+   "items": [
+    {
+     "no": "01",
+     "title": "Geoinformatics and Geomatics",
+     "answers": [
+      "Two",
+      "Use of information technology for collection, analysis, storage, retrieval, representation, dissemination of Earth information",
+      "Photogrammetry, remote sensing and geographic information systems",
+      "In the early 1980s",
+      "A modern discipline integrating acquisition, modelling, analysis, management of spatially referenced data"
+     ]
+    },
+    {
+     "no": "02",
+     "title": "Origin of the term Geomatics",
+     "answers": [
+      "The Frence word Ge’omatique",
+      "North America",
+      "Europe",
+      "Geomatics",
+      "Jachimski"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "Datum accuracy",
+     "answers": [
+      "A datum",
+      "To improve the accuracy of NAD27",
+      "250,000 stations",
+      "GPS technology",
+      "GIS project uses layers from different sources / different datums"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "Map scale and spatial scale",
+     "answers": [
+      "Map scale",
+      "24,000 centimeters",
+      "Larger",
+      "The size of area or extent",
+      "Spatial scale is not rigidly defined"
+     ]
+    },
+    {
+     "no": "06",
+     "title": "Elements of the raster data model",
+     "answers": [
+      "A grid or an image",
+      "Pixels",
+      "At the upper-left corner of the raster",
+      "Single cells",
+      "A matrix"
+     ]
+    },
+    {
+     "no": "07",
+     "title": "Projection types",
+     "answers": [
+      "Flat",
+      "Developable surfaces.",
+      "Mathematical algorithms.",
+      "Tangent",
+      "Secant"
+     ]
+    },
+    {
+     "no": "08",
+     "title": "Conic projections",
+     "answers": [
+      "Conic surface",
+      "As rings",
+      "At the apex, or point, of the cone.",
+      "Central meridian.",
+      "More distortion"
+     ]
+    },
+    {
+     "no": "09",
+     "title": "Cylindric projections",
+     "answers": [
+      "The equator",
+      "Parallel. (!) xem ghi chú ở đề",
+      "It is conformal and displays true direction along straight lines.",
+      "equally",
+      "Increases toward the poles"
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Planar projections",
+     "answers": [
+      "Onto a flat surface touching the globe.",
+      "An azimuthal projection or a zenithal projection.",
+      "Polar regions.",
+      "North Pole, South Pole, a point on the equator, or any point in between",
+      "Center of the earth / surface point opposite the focus / point external to the globe"
+     ]
+    }
+   ]
+  }
+ ]
+}

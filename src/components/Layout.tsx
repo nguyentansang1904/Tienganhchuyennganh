@@ -1,6 +1,6 @@
-// Khung trang: thanh ngang trên cùng (máy tính) và thanh 5 mục dưới đáy (điện thoại).
+// Khung trang: thanh ngang trên cùng (máy tính) và thanh 6 mục dưới đáy (điện thoại).
 import type { ReactNode } from 'react';
-import { BookOpen, ClipboardCheck, Ellipsis, NotebookPen, Route, type LucideIcon } from 'lucide-react';
+import { BookOpen, ClipboardCheck, Ellipsis, GraduationCap, NotebookPen, Route, type LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { href, usePath } from '../lib/router';
 import { mistakeIds, useProgress } from '../lib/store';
@@ -8,6 +8,7 @@ import { mistakeIds, useProgress } from '../lib/store';
 const NAV: { path: string; label: string; icon: LucideIcon; also?: RegExp }[] = [
   // Trang chủ đề và trang đọc bài nằm trong mục "Lộ trình"
   { path: '/', label: 'Lộ trình', icon: Route, also: /^\/(lessons|read)\b/ },
+  { path: '/de-cuong', label: 'Đề cương', icon: GraduationCap },
   { path: '/review', label: 'Học thuộc', icon: BookOpen },
   { path: '/exam', label: 'Thi thử', icon: ClipboardCheck },
   { path: '/mistakes', label: 'Lỗi sai', icon: NotebookPen },
@@ -32,7 +33,7 @@ export default function Layout({ children }: { children: ReactNode }) {
             </svg>
             GeoEnglish
           </a>
-          <nav className="hidden items-stretch gap-7 md:flex" aria-label="Điều hướng chính">
+          <nav className="hidden items-stretch gap-6 md:flex" aria-label="Điều hướng chính">
             {NAV.map((item) => {
               const active = isActive(path, item);
               return (
@@ -56,7 +57,7 @@ export default function Layout({ children }: { children: ReactNode }) {
 
       <main className="mx-auto w-full max-w-5xl px-4 pt-6 pb-28 sm:px-6 md:pt-9 md:pb-16 print:pb-0">{children}</main>
 
-      <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t bg-background pb-[env(safe-area-inset-bottom)] md:hidden print:hidden" aria-label="Điều hướng chính">
+      <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-6 border-t bg-background pb-[env(safe-area-inset-bottom)] md:hidden print:hidden" aria-label="Điều hướng chính">
         {NAV.map((item) => {
           const active = isActive(path, item);
           return (

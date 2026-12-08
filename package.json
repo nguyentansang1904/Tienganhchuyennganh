@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
-    "test": "tsx --test tests/topics.test.ts"
+    "test": "tsx --test tests/topics.test.ts tests/decuong.test.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
